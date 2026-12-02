@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_uI6y4O51EfGpe9AxxQR4kg" name="COMP5047_Task5_AccommodationOffice">
+  <packageImport xmi:id="_uMLiQO51EfGpe9AxxQR4kg">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Class" xmi:id="_7vgkYO51EfGpe9AxxQR4kg" name="AdmissionsDecisionController" visibility="private">
+    <ownedAttribute xmi:id="_HqIG0O53EfGpe9AxxQR4kg" name="service" type="_TvVlIO53EfGpe9AxxQR4kg"/>
+    <ownedAttribute xmi:id="_9GFUwu6AEfGpe9AxxQR4kg" name="admissionsdecisionservice" type="__Fb-YO51EfGpe9AxxQR4kg" association="_9GEtsO6AEfGpe9AxxQR4kg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_9GF70O6AEfGpe9AxxQR4kg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_9GF70e6AEfGpe9AxxQR4kg" value="1"/>
+    </ownedAttribute>
+    <ownedOperation xmi:id="_sCRkkO53EfGpe9AxxQR4kg" name="submitDecision">
+      <ownedParameter xmi:id="_9Xot4O53EfGpe9AxxQR4kg" name="applicationId" type="_Of2MAO54EfGpe9AxxQR4kg"/>
+      <ownedParameter xmi:id="_xjJWsO54EfGpe9AxxQR4kg" name="decision" type="_1POm4O54EfGpe9AxxQR4kg"/>
+      <ownedParameter xmi:id="_3SrFUO54EfGpe9AxxQR4kg" name="staffId" type="_6WCvsO54EfGpe9AxxQR4kg"/>
+      <ownedParameter xmi:id="_h3NXYO56EfGpe9AxxQR4kg" name="result" type="_nwHrgO56EfGpe9AxxQR4kg" direction="return"/>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="__Fb-YO51EfGpe9AxxQR4kg" name="AdmissionsDecisionService">
+    <ownedAttribute xmi:id="_agBcgO58EfGpe9AxxQR4kg" name="decisionRepository" type="_i-FN8O58EfGpe9AxxQR4kg"/>
+    <ownedAttribute xmi:id="_grKBsu5_EfGpe9AxxQR4kg" name="admissionsdecision" type="_A_oaMO52EfGpe9AxxQR4kg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_grKBs-5_EfGpe9AxxQR4kg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_grKBtO5_EfGpe9AxxQR4kg" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_oWri8u5_EfGpe9AxxQR4kg" name="decisionrepository" type="_DQoMcO52EfGpe9AxxQR4kg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_oWsKAO5_EfGpe9AxxQR4kg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oWsKAe5_EfGpe9AxxQR4kg" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_789Jgu6AEfGpe9AxxQR4kg" name="application" type="_ACif0O52EfGpe9AxxQR4kg" association="_787UUO6AEfGpe9AxxQR4kg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_78-XoO6AEfGpe9AxxQR4kg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_78-Xoe6AEfGpe9AxxQR4kg" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_8iITIO6AEfGpe9AxxQR4kg" name="admissionsdecision" type="_A_oaMO52EfGpe9AxxQR4kg" association="_8iHsEO6AEfGpe9AxxQR4kg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_8iITIe6AEfGpe9AxxQR4kg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_8iITIu6AEfGpe9AxxQR4kg" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_-FpUUO6AEfGpe9AxxQR4kg" name="staff" type="_CQ8REO52EfGpe9AxxQR4kg" association="_-FotQO6AEfGpe9AxxQR4kg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_-FpUUe6AEfGpe9AxxQR4kg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_-FpUUu6AEfGpe9AxxQR4kg" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="__rZKIu6AEfGpe9AxxQR4kg" name="decisionrepository" type="_DQoMcO52EfGpe9AxxQR4kg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="__rZxMO6AEfGpe9AxxQR4kg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="__rZxMe6AEfGpe9AxxQR4kg" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_2k0xwu6BEfGpe9AxxQR4kg" name="decisionrepository" type="_DQoMcO52EfGpe9AxxQR4kg" association="_2kzjoO6BEfGpe9AxxQR4kg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_2k1Y0O6BEfGpe9AxxQR4kg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_2k1Y0e6BEfGpe9AxxQR4kg" value="1"/>
+    </ownedAttribute>
+    <ownedOperation xmi:id="_H93I4O58EfGpe9AxxQR4kg" name="recordDecision"/>
+    <ownedOperation xmi:id="_OZERwO58EfGpe9AxxQR4kg" name="validateDecision"/>
+    <ownedOperation xmi:id="_QBUB8O58EfGpe9AxxQR4kg" name="checkApplication"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_ACif0O52EfGpe9AxxQR4kg" name="Application">
+    <ownedAttribute xmi:id="_5V5kgO58EfGpe9AxxQR4kg" name="applicationId" type="_8KBR8O58EfGpe9AxxQR4kg"/>
+    <ownedAttribute xmi:id="_AeOSEO59EfGpe9AxxQR4kg" name="studentId" type="_FjPEEO59EfGpe9AxxQR4kg"/>
+    <ownedAttribute xmi:type="uml:ExtensionEnd" xmi:id="_IskMgO59EfGpe9AxxQR4kg" name="status" aggregation="composite"/>
+    <ownedOperation xmi:id="_Pp2uwO59EfGpe9AxxQR4kg" name="getStatus"/>
+    <ownedOperation xmi:id="_U1P1kO59EfGpe9AxxQR4kg" name="updateStatus"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_A_oaMO52EfGpe9AxxQR4kg" name="AdmissionsDecision">
+    <ownedAttribute xmi:id="_fBtCgO59EfGpe9AxxQR4kg" name="decisionId" type="_krO20O59EfGpe9AxxQR4kg"/>
+    <ownedAttribute xmi:id="_sK9XwO59EfGpe9AxxQR4kg" name="applicationId" type="_umdw4O59EfGpe9AxxQR4kg"/>
+    <ownedAttribute xmi:id="_wqvVwO59EfGpe9AxxQR4kg" name="decisionType" type="_3D1l0O59EfGpe9AxxQR4kg"/>
+    <ownedAttribute xmi:id="_6Zc2wO59EfGpe9AxxQR4kg" name="decisionDate" type="_9APS0O59EfGpe9AxxQR4kg"/>
+    <ownedAttribute xmi:id="_-7ZX8O59EfGpe9AxxQR4kg" name="staffId" type="_DPMIYO5-EfGpe9AxxQR4kg"/>
+    <ownedOperation xmi:id="_GAADIO5-EfGpe9AxxQR4kg" name="setDecision"/>
+    <ownedOperation xmi:id="_Hdt-UO5-EfGpe9AxxQR4kg" name="getDecision"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_CQ8REO52EfGpe9AxxQR4kg" name="Staff">
+    <ownedAttribute xmi:id="_X9BCUO5-EfGpe9AxxQR4kg" name="staffId" type="_eRR1sO5-EfGpe9AxxQR4kg"/>
+    <ownedAttribute xmi:id="_g-BIwO5-EfGpe9AxxQR4kg" name="staffName" type="_jiOx8O5-EfGpe9AxxQR4kg"/>
+    <ownedOperation xmi:id="_mHtmcO5-EfGpe9AxxQR4kg" name="getStaffId"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_DQoMcO52EfGpe9AxxQR4kg" name="DecisionRepository">
+    <ownedAttribute xmi:id="_uAAYYO5-EfGpe9AxxQR4kg" name="databaseConnection" type="_wNVyoO5-EfGpe9AxxQR4kg"/>
+    <ownedAttribute xmi:id="_Dc67Au6BEfGpe9AxxQR4kg" name="admissionsdecision" type="_A_oaMO52EfGpe9AxxQR4kg" association="_Dc6T8O6BEfGpe9AxxQR4kg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Dc67A-6BEfGpe9AxxQR4kg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Dc67BO6BEfGpe9AxxQR4kg" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_EcYz8u6BEfGpe9AxxQR4kg" name="application" type="_ACif0O52EfGpe9AxxQR4kg" association="_EcYM4O6BEfGpe9AxxQR4kg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_EcYz8-6BEfGpe9AxxQR4kg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_EcYz9O6BEfGpe9AxxQR4kg" value="1"/>
+    </ownedAttribute>
+    <ownedOperation xmi:id="_yIU4oO5-EfGpe9AxxQR4kg" name="saveDecision"/>
+    <ownedOperation xmi:id="_0BqY0O5-EfGpe9AxxQR4kg" name="findApplication"/>
+    <ownedOperation xmi:id="_1tdMQO5-EfGpe9AxxQR4kg" name="findDecision"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_TvVlIO53EfGpe9AxxQR4kg" name="AdmissionsDecisionService" visibility="private"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_Of2MAO54EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_puE34O54EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_1POm4O54EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_6WCvsO54EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_nwHrgO56EfGpe9AxxQR4kg" name="Boolean"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_fGvI8O58EfGpe9AxxQR4kg" name="DecisionRepository"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_i-FN8O58EfGpe9AxxQR4kg" name="DecisionRepository"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_8KBR8O58EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_FjPEEO59EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_MWfgkO59EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_krO20O59EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_umdw4O59EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_3D1l0O59EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_9APS0O59EfGpe9AxxQR4kg" name="Date"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_DPMIYO5-EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_eRR1sO5-EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_jiOx8O5-EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_wNVyoO5-EfGpe9AxxQR4kg" name="String"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_787UUO6AEfGpe9AxxQR4kg" memberEnd="_789Jgu6AEfGpe9AxxQR4kg _78-Xou6AEfGpe9AxxQR4kg">
+    <eAnnotations xmi:id="_789JgO6AEfGpe9AxxQR4kg" source="org.eclipse.papyrus">
+      <details xmi:id="_789Jge6AEfGpe9AxxQR4kg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:id="_78-Xou6AEfGpe9AxxQR4kg" name="admissionsdecisionservice" type="__Fb-YO51EfGpe9AxxQR4kg" association="_787UUO6AEfGpe9AxxQR4kg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_8iHsEO6AEfGpe9AxxQR4kg" memberEnd="_8iITIO6AEfGpe9AxxQR4kg _8iITI-6AEfGpe9AxxQR4kg">
+    <eAnnotations xmi:id="_8iHsEe6AEfGpe9AxxQR4kg" source="org.eclipse.papyrus">
+      <details xmi:id="_8iHsEu6AEfGpe9AxxQR4kg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:id="_8iITI-6AEfGpe9AxxQR4kg" name="admissionsdecisionservice" type="__Fb-YO51EfGpe9AxxQR4kg" association="_8iHsEO6AEfGpe9AxxQR4kg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_9GEtsO6AEfGpe9AxxQR4kg" memberEnd="_9GFUwu6AEfGpe9AxxQR4kg _9GF70u6AEfGpe9AxxQR4kg">
+    <eAnnotations xmi:id="_9GFUwO6AEfGpe9AxxQR4kg" source="org.eclipse.papyrus">
+      <details xmi:id="_9GFUwe6AEfGpe9AxxQR4kg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:id="_9GF70u6AEfGpe9AxxQR4kg" name="admissionsdecisioncontroller" type="_7vgkYO51EfGpe9AxxQR4kg" association="_9GEtsO6AEfGpe9AxxQR4kg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_-FotQO6AEfGpe9AxxQR4kg" memberEnd="_-FpUUO6AEfGpe9AxxQR4kg _-FpUU-6AEfGpe9AxxQR4kg">
+    <eAnnotations xmi:id="_-FotQe6AEfGpe9AxxQR4kg" source="org.eclipse.papyrus">
+      <details xmi:id="_-FotQu6AEfGpe9AxxQR4kg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:id="_-FpUU-6AEfGpe9AxxQR4kg" name="admissionsdecisionservice" type="__Fb-YO51EfGpe9AxxQR4kg" association="_-FotQO6AEfGpe9AxxQR4kg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Dc6T8O6BEfGpe9AxxQR4kg" memberEnd="_Dc67Au6BEfGpe9AxxQR4kg _Dc67Be6BEfGpe9AxxQR4kg">
+    <eAnnotations xmi:id="_Dc67AO6BEfGpe9AxxQR4kg" source="org.eclipse.papyrus">
+      <details xmi:id="_Dc67Ae6BEfGpe9AxxQR4kg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:id="_Dc67Be6BEfGpe9AxxQR4kg" name="decisionrepository" type="_DQoMcO52EfGpe9AxxQR4kg" association="_Dc6T8O6BEfGpe9AxxQR4kg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_EcYM4O6BEfGpe9AxxQR4kg" memberEnd="_EcYz8u6BEfGpe9AxxQR4kg _EcYz9e6BEfGpe9AxxQR4kg">
+    <eAnnotations xmi:id="_EcYz8O6BEfGpe9AxxQR4kg" source="org.eclipse.papyrus">
+      <details xmi:id="_EcYz8e6BEfGpe9AxxQR4kg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:id="_EcYz9e6BEfGpe9AxxQR4kg" name="decisionrepository" type="_DQoMcO52EfGpe9AxxQR4kg" association="_EcYM4O6BEfGpe9AxxQR4kg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_2kzjoO6BEfGpe9AxxQR4kg" memberEnd="_2k0xwu6BEfGpe9AxxQR4kg _2k1Y0u6BEfGpe9AxxQR4kg">
+    <eAnnotations xmi:id="_2k0xwO6BEfGpe9AxxQR4kg" source="org.eclipse.papyrus">
+      <details xmi:id="_2k0xwe6BEfGpe9AxxQR4kg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:id="_2k1Y0u6BEfGpe9AxxQR4kg" name="admissionsdecisionservice" type="__Fb-YO51EfGpe9AxxQR4kg" association="_2kzjoO6BEfGpe9AxxQR4kg"/>
+  </packagedElement>
+</uml:Model>
