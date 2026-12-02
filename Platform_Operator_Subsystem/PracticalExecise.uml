@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_MHjggOeJEfGbwqIgoUurVg" name="Access Protected Functions">
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:version="20131001" xmi:id="_MHjggOeJEfGbwqIgoUurVg" name="Access Protected Functions">
   <packageImport xmi:type="uml:PackageImport" xmi:id="_ML3YwOeJEfGbwqIgoUurVg">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
@@ -56,10 +56,7 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_B9YkYuf-EfGVJa-hSm4d3w" name="modify permission" type="_gVePEOf8EfGVJa-hSm4d3w" association="_B9X9UOf-EfGVJa-hSm4d3w"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_B9ZLcOf-EfGVJa-hSm4d3w" name="platform operator " type="_B3plQOf9EfGVJa-hSm4d3w" association="_B9X9UOf-EfGVJa-hSm4d3w"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Activity" xmi:id="_WCHnsO3VEfG_B54veowyRA" name="Access Protected Functions" node="_ye6QEO3jEfG_B54veowyRA _HMbA8O3kEfG_B54veowyRA _N4hskO3kEfG_B54veowyRA _PTM60O3kEfG_B54veowyRA _QhDOAO3kEfG_B54veowyRA _RqcfAO3kEfG_B54veowyRA _cwcjEO3kEfG_B54veowyRA _diNXMO3kEfG_B54veowyRA _rW0WkO3kEfG_B54veowyRA _8vOXYO3lEfG_B54veowyRA _Jo2DQO3oEfG_B54veowyRA _eRcNAO3qEfG_B54veowyRA _8fe48O3qEfG_B54veowyRA _LlQlQO3rEfG_B54veowyRA _RRGGsO3rEfG_B54veowyRA _VCDP0O3rEfG_B54veowyRA _CtNpsO3vEfG_B54veowyRA _4gru0O3vEfG_B54veowyRA _OTAysO3wEfG_B54veowyRA _U_6vkO3wEfG_B54veowyRA" group="_8LLWgO3iEfG_B54veowyRA _NOpekO3jEfG_B54veowyRA">
-    <edge xmi:type="uml:ControlFlow" xmi:id="_xDYl4O3mEfG_B54veowyRA" inPartition="_8LLWgO3iEfG_B54veowyRA" target="_OTAysO3wEfG_B54veowyRA" source="_QhDOAO3kEfG_B54veowyRA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_mSdvEO3oEfG_B54veowyRA" inPartition="_8LLWgO3iEfG_B54veowyRA" target="_OTAysO3wEfG_B54veowyRA" source="_ye6QEO3jEfG_B54veowyRA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_VPncoO3pEfG_B54veowyRA" target="_N4hskO3kEfG_B54veowyRA" source="_HMbA8O3kEfG_B54veowyRA"/>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_WCHnsO3VEfG_B54veowyRA" name="Access Protected Functions" node="_ye6QEO3jEfG_B54veowyRA _HMbA8O3kEfG_B54veowyRA _N4hskO3kEfG_B54veowyRA _PTM60O3kEfG_B54veowyRA _QhDOAO3kEfG_B54veowyRA _RqcfAO3kEfG_B54veowyRA _cwcjEO3kEfG_B54veowyRA _diNXMO3kEfG_B54veowyRA _rW0WkO3kEfG_B54veowyRA _8vOXYO3lEfG_B54veowyRA _Jo2DQO3oEfG_B54veowyRA _8fe48O3qEfG_B54veowyRA _OTAysO3wEfG_B54veowyRA _pgGE4O45EfG7k9cvXfzTag" group="_NOpekO3jEfG_B54veowyRA _8LLWgO3iEfG_B54veowyRA">
     <edge xmi:type="uml:ControlFlow" xmi:id="_YL5nkO3pEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA" target="_Jo2DQO3oEfG_B54veowyRA" source="_N4hskO3kEfG_B54veowyRA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_kZfl0O3pEfG_B54veowyRA" target="_QhDOAO3kEfG_B54veowyRA" source="_Jo2DQO3oEfG_B54veowyRA">
       <guard xmi:type="uml:OpaqueExpression" xmi:id="_H-XsMO3tEfG_B54veowyRA" name="OpaqueExpression1">
@@ -70,13 +67,12 @@
     <edge xmi:type="uml:ControlFlow" xmi:id="_nuDG0O3pEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA" target="_rW0WkO3kEfG_B54veowyRA" source="_Jo2DQO3oEfG_B54veowyRA">
       <guard xmi:type="uml:OpaqueExpression" xmi:id="_rf1ZkO3tEfG_B54veowyRA" name="OpaqueExpression1">
         <language>natural language</language>
-        <body>yes&#xD;
+        <body>yes&#13;
 </body>
       </guard>
     </edge>
     <edge xmi:type="uml:ControlFlow" xmi:id="_428hcO3pEfG_B54veowyRA" target="_RqcfAO3kEfG_B54veowyRA" source="_rW0WkO3kEfG_B54veowyRA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_A6COIO3qEfG_B54veowyRA" target="_PTM60O3kEfG_B54veowyRA" source="_RqcfAO3kEfG_B54veowyRA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_eR4R4O3qEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA" target="_eRcNAO3qEfG_B54veowyRA" source="_PTM60O3kEfG_B54veowyRA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_vP55QO3qEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA" target="_8vOXYO3lEfG_B54veowyRA" source="_PTM60O3kEfG_B54veowyRA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_ClE-MO3rEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA" target="_8fe48O3qEfG_B54veowyRA" source="_8vOXYO3lEfG_B54veowyRA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_GATH4O3rEfG_B54veowyRA" target="_cwcjEO3kEfG_B54veowyRA" source="_8fe48O3qEfG_B54veowyRA">
@@ -90,41 +86,31 @@
     <edge xmi:type="uml:ControlFlow" xmi:id="_I-c7EO3rEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA" target="_diNXMO3kEfG_B54veowyRA" source="_8fe48O3qEfG_B54veowyRA">
       <guard xmi:type="uml:OpaqueExpression" xmi:id="_q1SyUO3uEfG_B54veowyRA" name="OpaqueExpression1">
         <language>natural</language>
-        <body>yes&#xD;
+        <body>yes&#13;
 </body>
       </guard>
     </edge>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_VChw8O3rEfG_B54veowyRA" target="_VCDP0O3rEfG_B54veowyRA" source="_cwcjEO3kEfG_B54veowyRA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_d_tuYO3rEfG_B54veowyRA" target="_VCDP0O3rEfG_B54veowyRA" source="_diNXMO3kEfG_B54veowyRA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_ucDlAO3rEfG_B54veowyRA" target="_VCDP0O3rEfG_B54veowyRA" source="_RRGGsO3rEfG_B54veowyRA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_vNKR0O3rEfG_B54veowyRA" target="_VCDP0O3rEfG_B54veowyRA" source="_VCDP0O3rEfG_B54veowyRA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_DFd5AO3sEfG_B54veowyRA" target="_VCDP0O3rEfG_B54veowyRA" source="_VCDP0O3rEfG_B54veowyRA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_S3Ug0O3vEfG_B54veowyRA" target="_CtNpsO3vEfG_B54veowyRA" source="_CtNpsO3vEfG_B54veowyRA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_TZ_wEO3vEfG_B54veowyRA" target="_CtNpsO3vEfG_B54veowyRA" source="_VCDP0O3rEfG_B54veowyRA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_VAbF4O3wEfG_B54veowyRA" target="_U_6vkO3wEfG_B54veowyRA" source="_OTAysO3wEfG_B54veowyRA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_ZZ19MO3wEfG_B54veowyRA" target="_N4hskO3kEfG_B54veowyRA" source="_HMbA8O3kEfG_B54veowyRA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_UdzrkO3xEfG_B54veowyRA" inPartition="_8LLWgO3iEfG_B54veowyRA" target="_HMbA8O3kEfG_B54veowyRA" source="_OTAysO3wEfG_B54veowyRA"/>
-    <group xmi:type="uml:ActivityPartition" xmi:id="_8LLWgO3iEfG_B54veowyRA" name="Platform Operator" node="_ye6QEO3jEfG_B54veowyRA _HMbA8O3kEfG_B54veowyRA _QhDOAO3kEfG_B54veowyRA _RqcfAO3kEfG_B54veowyRA _cwcjEO3kEfG_B54veowyRA _4gru0O3vEfG_B54veowyRA _OTAysO3wEfG_B54veowyRA" edge="_xDYl4O3mEfG_B54veowyRA _mSdvEO3oEfG_B54veowyRA _UdzrkO3xEfG_B54veowyRA"/>
-    <group xmi:type="uml:ActivityPartition" xmi:id="_NOpekO3jEfG_B54veowyRA" name="System" node="_N4hskO3kEfG_B54veowyRA _PTM60O3kEfG_B54veowyRA _diNXMO3kEfG_B54veowyRA _rW0WkO3kEfG_B54veowyRA _8vOXYO3lEfG_B54veowyRA _Jo2DQO3oEfG_B54veowyRA _eRcNAO3qEfG_B54veowyRA _8fe48O3qEfG_B54veowyRA _U_6vkO3wEfG_B54veowyRA" edge="_YL5nkO3pEfG_B54veowyRA _nuDG0O3pEfG_B54veowyRA _eR4R4O3qEfG_B54veowyRA _vP55QO3qEfG_B54veowyRA _ClE-MO3rEfG_B54veowyRA _I-c7EO3rEfG_B54veowyRA"/>
-    <node xmi:type="uml:InitialNode" xmi:id="_ye6QEO3jEfG_B54veowyRA" name="InitialNode3" outgoing="_mSdvEO3oEfG_B54veowyRA" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
-    <node xmi:type="uml:OpaqueAction" xmi:id="_HMbA8O3kEfG_B54veowyRA" name="Enter login credentials" incoming="_UdzrkO3xEfG_B54veowyRA" outgoing="_VPncoO3pEfG_B54veowyRA _ZZ19MO3wEfG_B54veowyRA" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
-    <node xmi:type="uml:OpaqueAction" xmi:id="_N4hskO3kEfG_B54veowyRA" name="Validate credentials" incoming="_VPncoO3pEfG_B54veowyRA _ZZ19MO3wEfG_B54veowyRA" outgoing="_YL5nkO3pEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
-    <node xmi:type="uml:OpaqueAction" xmi:id="_PTM60O3kEfG_B54veowyRA" name="Retrieve role permissions" incoming="_A6COIO3qEfG_B54veowyRA" outgoing="_eR4R4O3qEfG_B54veowyRA _vP55QO3qEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
-    <node xmi:type="uml:OpaqueAction" xmi:id="_QhDOAO3kEfG_B54veowyRA" name="Display login error(retry login)" incoming="_kZfl0O3pEfG_B54veowyRA" outgoing="_xDYl4O3mEfG_B54veowyRA" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_J91lwO4-EfG7k9cvXfzTag" inPartition="_8LLWgO3iEfG_B54veowyRA" target="_OTAysO3wEfG_B54veowyRA" source="_ye6QEO3jEfG_B54veowyRA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Z9FMgO5FEfG7k9cvXfzTag" target="_pgGE4O45EfG7k9cvXfzTag" source="_diNXMO3kEfG_B54veowyRA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_yjrHwO5FEfG7k9cvXfzTag" target="_pgGE4O45EfG7k9cvXfzTag" source="_cwcjEO3kEfG_B54veowyRA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_-U_ZsO5FEfG7k9cvXfzTag" inPartition="_8LLWgO3iEfG_B54veowyRA" target="_OTAysO3wEfG_B54veowyRA" source="_QhDOAO3kEfG_B54veowyRA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_q8zAgO5GEfG7k9cvXfzTag" inPartition="_8LLWgO3iEfG_B54veowyRA" target="_HMbA8O3kEfG_B54veowyRA" source="_OTAysO3wEfG_B54veowyRA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_8LLWgO3iEfG_B54veowyRA" name="Platform Operator" node="_ye6QEO3jEfG_B54veowyRA _HMbA8O3kEfG_B54veowyRA _QhDOAO3kEfG_B54veowyRA _RqcfAO3kEfG_B54veowyRA _cwcjEO3kEfG_B54veowyRA _OTAysO3wEfG_B54veowyRA" edge="_J91lwO4-EfG7k9cvXfzTag _-U_ZsO5FEfG7k9cvXfzTag _q8zAgO5GEfG7k9cvXfzTag"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_NOpekO3jEfG_B54veowyRA" name="System" node="_N4hskO3kEfG_B54veowyRA _PTM60O3kEfG_B54veowyRA _diNXMO3kEfG_B54veowyRA _rW0WkO3kEfG_B54veowyRA _8vOXYO3lEfG_B54veowyRA _Jo2DQO3oEfG_B54veowyRA _8fe48O3qEfG_B54veowyRA" edge="_YL5nkO3pEfG_B54veowyRA _nuDG0O3pEfG_B54veowyRA _vP55QO3qEfG_B54veowyRA _ClE-MO3rEfG_B54veowyRA _I-c7EO3rEfG_B54veowyRA"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_ye6QEO3jEfG_B54veowyRA" name="initial node " outgoing="_J91lwO4-EfG7k9cvXfzTag" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_HMbA8O3kEfG_B54veowyRA" name="Enter login credentials" incoming="_q8zAgO5GEfG7k9cvXfzTag" outgoing="_ZZ19MO3wEfG_B54veowyRA" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_N4hskO3kEfG_B54veowyRA" name="Validate credentials" incoming="_ZZ19MO3wEfG_B54veowyRA" outgoing="_YL5nkO3pEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_PTM60O3kEfG_B54veowyRA" name="Retrieve role permissions" incoming="_A6COIO3qEfG_B54veowyRA" outgoing="_vP55QO3qEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_QhDOAO3kEfG_B54veowyRA" name="Display login error(retry login)" incoming="_kZfl0O3pEfG_B54veowyRA" outgoing="_-U_ZsO5FEfG7k9cvXfzTag" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_RqcfAO3kEfG_B54veowyRA" name="Request protected function" incoming="_428hcO3pEfG_B54veowyRA" outgoing="_A6COIO3qEfG_B54veowyRA" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
-    <node xmi:type="uml:OpaqueAction" xmi:id="_cwcjEO3kEfG_B54veowyRA" name="&#x9;Display access denied" incoming="_GATH4O3rEfG_B54veowyRA" outgoing="_VChw8O3rEfG_B54veowyRA" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
-    <node xmi:type="uml:OpaqueAction" xmi:id="_diNXMO3kEfG_B54veowyRA" name="Grant access and execute function" incoming="_I-c7EO3rEfG_B54veowyRA" outgoing="_d_tuYO3rEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_cwcjEO3kEfG_B54veowyRA" name="&#9;Display access denied" incoming="_GATH4O3rEfG_B54veowyRA" outgoing="_yjrHwO5FEfG7k9cvXfzTag" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_diNXMO3kEfG_B54veowyRA" name="Grant access and execute function" incoming="_I-c7EO3rEfG_B54veowyRA" outgoing="_Z9FMgO5FEfG7k9cvXfzTag" inPartition="_NOpekO3jEfG_B54veowyRA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_rW0WkO3kEfG_B54veowyRA" name="Load operator role" incoming="_nuDG0O3pEfG_B54veowyRA" outgoing="_428hcO3pEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_8vOXYO3lEfG_B54veowyRA" name="Check permissions" incoming="_vP55QO3qEfG_B54veowyRA" outgoing="_ClE-MO3rEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
     <node xmi:type="uml:DecisionNode" xmi:id="_Jo2DQO3oEfG_B54veowyRA" name="Valid" incoming="_YL5nkO3pEfG_B54veowyRA" outgoing="_kZfl0O3pEfG_B54veowyRA _nuDG0O3pEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
-    <node xmi:type="uml:DecisionNode" xmi:id="_eRcNAO3qEfG_B54veowyRA" name="DecisionNode22" incoming="_eR4R4O3qEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
     <node xmi:type="uml:DecisionNode" xmi:id="_8fe48O3qEfG_B54veowyRA" name="Access allowe?" incoming="_ClE-MO3rEfG_B54veowyRA" outgoing="_GATH4O3rEfG_B54veowyRA _I-c7EO3rEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
-    <node xmi:type="uml:DecisionNode" xmi:id="_LlQlQO3rEfG_B54veowyRA" name=""/>
-    <node xmi:type="uml:InitialNode" xmi:id="_RRGGsO3rEfG_B54veowyRA" name="Activity Final Node." outgoing="_ucDlAO3rEfG_B54veowyRA"/>
-    <node xmi:type="uml:DecisionNode" xmi:id="_VCDP0O3rEfG_B54veowyRA" name="DecisionNode31" incoming="_VChw8O3rEfG_B54veowyRA _d_tuYO3rEfG_B54veowyRA _ucDlAO3rEfG_B54veowyRA _vNKR0O3rEfG_B54veowyRA _DFd5AO3sEfG_B54veowyRA" outgoing="_vNKR0O3rEfG_B54veowyRA _DFd5AO3sEfG_B54veowyRA _TZ_wEO3vEfG_B54veowyRA"/>
-    <node xmi:type="uml:ActivityFinalNode" xmi:id="_CtNpsO3vEfG_B54veowyRA" name="Activity Final Node" incoming="_S3Ug0O3vEfG_B54veowyRA _TZ_wEO3vEfG_B54veowyRA" outgoing="_S3Ug0O3vEfG_B54veowyRA"/>
-    <node xmi:type="uml:MergeNode" xmi:id="_4gru0O3vEfG_B54veowyRA" name="MergeNode40" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
-    <node xmi:type="uml:MergeNode" xmi:id="_OTAysO3wEfG_B54veowyRA" name="MergeNode" incoming="_xDYl4O3mEfG_B54veowyRA _mSdvEO3oEfG_B54veowyRA" outgoing="_VAbF4O3wEfG_B54veowyRA _UdzrkO3xEfG_B54veowyRA" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
-    <node xmi:type="uml:DecisionNode" xmi:id="_U_6vkO3wEfG_B54veowyRA" name="z" incoming="_VAbF4O3wEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
+    <node xmi:type="uml:MergeNode" xmi:id="_OTAysO3wEfG_B54veowyRA" name="MergeNode1" incoming="_J91lwO4-EfG7k9cvXfzTag _-U_ZsO5FEfG7k9cvXfzTag" outgoing="_q8zAgO5GEfG7k9cvXfzTag" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_pgGE4O45EfG7k9cvXfzTag" name="ActivityFinalNode2" incoming="_Z9FMgO5FEfG7k9cvXfzTag _yjrHwO5FEfG7k9cvXfzTag"/>
   </packagedElement>
 </uml:Model>
