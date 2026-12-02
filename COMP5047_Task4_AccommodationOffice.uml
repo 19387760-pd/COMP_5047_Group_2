@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_7CRBsO5mEfGpe9AxxQR4kg" name="COMP5047_Task4_AccommodationOffice">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_7HPBQO5mEfGpe9AxxQR4kg">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Component" xmi:id="_sv89MO5nEfGpe9AxxQR4kg" name="External University SIS"/>
+  <packagedElement xmi:type="uml:Package" xmi:id="_5TXdoO5rEfGpe9AxxQR4kg" name="Accommodation Office Microservice Architecture">
+    <packagedElement xmi:type="uml:Component" xmi:id="_XUgIQO5nEfGpe9AxxQR4kg" name="API Gateway">
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_7c6uoO5sEfGpe9AxxQR4kg" client="_XUgIQO5nEfGpe9AxxQR4kg" supplier="_jZAb8O5nEfGpe9AxxQR4kg"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_ILmAsO5tEfGpe9AxxQR4kg" client="_XUgIQO5nEfGpe9AxxQR4kg" supplier="_l-LHYO5nEfGpe9AxxQR4kg"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_hCdzoO5tEfGpe9AxxQR4kg" client="_XUgIQO5nEfGpe9AxxQR4kg" supplier="_oNRcMO5nEfGpe9AxxQR4kg"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_iJBMAO5tEfGpe9AxxQR4kg" client="_XUgIQO5nEfGpe9AxxQR4kg" supplier="_rec5EO5nEfGpe9AxxQR4kg"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_jL1T4O5tEfGpe9AxxQR4kg" client="_XUgIQO5nEfGpe9AxxQR4kg" supplier="_pigw0O5nEfGpe9AxxQR4kg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_jZAb8O5nEfGpe9AxxQR4kg" name="Application Management Service">
+      <nestedClassifier xmi:type="uml:Interface" xmi:id="_IninwO5rEfGpe9AxxQR4kg" name="IApplicationManagment">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_PbUBoO5rEfGpe9AxxQR4kg" name="submitApplication, getApplication"/>
+      </nestedClassifier>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_ul48YO5tEfGpe9AxxQR4kg" client="_jZAb8O5nEfGpe9AxxQR4kg" supplier="_l-LHYO5nEfGpe9AxxQR4kg"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_xuazkO5tEfGpe9AxxQR4kg" client="_jZAb8O5nEfGpe9AxxQR4kg" supplier="_oNRcMO5nEfGpe9AxxQR4kg"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_2BvC4O5tEfGpe9AxxQR4kg" client="_jZAb8O5nEfGpe9AxxQR4kg" supplier="_pigw0O5nEfGpe9AxxQR4kg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_oNRcMO5nEfGpe9AxxQR4kg" name="Enrolment Verification Service">
+      <nestedClassifier xmi:type="uml:Interface" xmi:id="_Mci_4O5qEfGpe9AxxQR4kg" name="IEnrolmentVerification">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_DIT-8O5rEfGpe9AxxQR4kg" name="&#x9;verifyEnrolment"/>
+      </nestedClassifier>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_7aDycO5tEfGpe9AxxQR4kg" client="_oNRcMO5nEfGpe9AxxQR4kg" supplier="_sv89MO5nEfGpe9AxxQR4kg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_rec5EO5nEfGpe9AxxQR4kg" name="Room Transfer Service">
+      <nestedClassifier xmi:type="uml:Interface" xmi:id="_q7DJsO5qEfGpe9AxxQR4kg" name="&#x9;IRoomTransfer">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_HeU88O5rEfGpe9AxxQR4kg" name="&#x9;submitTransferRequest, checkCompatibility, calculateRentAdjustment"/>
+      </nestedClassifier>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_4hx9wO5tEfGpe9AxxQR4kg" client="_rec5EO5nEfGpe9AxxQR4kg" supplier="_l-LHYO5nEfGpe9AxxQR4kg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_l-LHYO5nEfGpe9AxxQR4kg" name="Rules and Quotas Service">
+      <nestedClassifier xmi:type="uml:Interface" xmi:id="_Ke3yQO5qEfGpe9AxxQR4kg" name="IRulesAndQuotas">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="__cueAO5qEfGpe9AxxQR4kg" name="evaluateEligibility, manageQuota"/>
+      </nestedClassifier>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_pigw0O5nEfGpe9AxxQR4kg" name="Admissions Decision Service">
+      <nestedClassifier xmi:type="uml:Interface" xmi:id="_dVJUsO5qEfGpe9AxxQR4kg" name="IAdmissionsDecision">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_FWV8wO5rEfGpe9AxxQR4kg" name="recordDecision"/>
+      </nestedClassifier>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>
