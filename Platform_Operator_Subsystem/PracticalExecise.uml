@@ -1,5 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:version="20131001" xmi:id="_MHjggOeJEfGbwqIgoUurVg" name="Access Protected Functions">
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_MHjggOeJEfGbwqIgoUurVg" name="Access Protected Functions">
+  <ownedComment xmi:type="uml:Comment" xmi:id="_DztgoO5QEfGkUtpw1kJNsg"/>
+  <ownedComment xmi:type="uml:Comment" xmi:id="_mY0TcO5QEfGkUtpw1kJNsg"/>
   <packageImport xmi:type="uml:PackageImport" xmi:id="_ML3YwOeJEfGbwqIgoUurVg">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
@@ -67,7 +69,7 @@
     <edge xmi:type="uml:ControlFlow" xmi:id="_nuDG0O3pEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA" target="_rW0WkO3kEfG_B54veowyRA" source="_Jo2DQO3oEfG_B54veowyRA">
       <guard xmi:type="uml:OpaqueExpression" xmi:id="_rf1ZkO3tEfG_B54veowyRA" name="OpaqueExpression1">
         <language>natural language</language>
-        <body>yes&#13;
+        <body>yes&#xD;
 </body>
       </guard>
     </edge>
@@ -86,7 +88,7 @@
     <edge xmi:type="uml:ControlFlow" xmi:id="_I-c7EO3rEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA" target="_diNXMO3kEfG_B54veowyRA" source="_8fe48O3qEfG_B54veowyRA">
       <guard xmi:type="uml:OpaqueExpression" xmi:id="_q1SyUO3uEfG_B54veowyRA" name="OpaqueExpression1">
         <language>natural</language>
-        <body>yes&#13;
+        <body>yes&#xD;
 </body>
       </guard>
     </edge>
@@ -104,7 +106,7 @@
     <node xmi:type="uml:OpaqueAction" xmi:id="_PTM60O3kEfG_B54veowyRA" name="Retrieve role permissions" incoming="_A6COIO3qEfG_B54veowyRA" outgoing="_vP55QO3qEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_QhDOAO3kEfG_B54veowyRA" name="Display login error(retry login)" incoming="_kZfl0O3pEfG_B54veowyRA" outgoing="_-U_ZsO5FEfG7k9cvXfzTag" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_RqcfAO3kEfG_B54veowyRA" name="Request protected function" incoming="_428hcO3pEfG_B54veowyRA" outgoing="_A6COIO3qEfG_B54veowyRA" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
-    <node xmi:type="uml:OpaqueAction" xmi:id="_cwcjEO3kEfG_B54veowyRA" name="&#9;Display access denied" incoming="_GATH4O3rEfG_B54veowyRA" outgoing="_yjrHwO5FEfG7k9cvXfzTag" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_cwcjEO3kEfG_B54veowyRA" name="&#x9;Display access denied" incoming="_GATH4O3rEfG_B54veowyRA" outgoing="_yjrHwO5FEfG7k9cvXfzTag" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_diNXMO3kEfG_B54veowyRA" name="Grant access and execute function" incoming="_I-c7EO3rEfG_B54veowyRA" outgoing="_Z9FMgO5FEfG7k9cvXfzTag" inPartition="_NOpekO3jEfG_B54veowyRA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_rW0WkO3kEfG_B54veowyRA" name="Load operator role" incoming="_nuDG0O3pEfG_B54veowyRA" outgoing="_428hcO3pEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_8vOXYO3lEfG_B54veowyRA" name="Check permissions" incoming="_vP55QO3qEfG_B54veowyRA" outgoing="_ClE-MO3rEfG_B54veowyRA" inPartition="_NOpekO3jEfG_B54veowyRA"/>
@@ -113,4 +115,489 @@
     <node xmi:type="uml:MergeNode" xmi:id="_OTAysO3wEfG_B54veowyRA" name="MergeNode1" incoming="_J91lwO4-EfG7k9cvXfzTag _-U_ZsO5FEfG7k9cvXfzTag" outgoing="_q8zAgO5GEfG7k9cvXfzTag" inPartition="_8LLWgO3iEfG_B54veowyRA"/>
     <node xmi:type="uml:ActivityFinalNode" xmi:id="_pgGE4O45EfG7k9cvXfzTag" name="ActivityFinalNode2" incoming="_Z9FMgO5FEfG7k9cvXfzTag _yjrHwO5FEfG7k9cvXfzTag"/>
   </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_69OoIO5PEfGkUtpw1kJNsg" name="Operator Dashboard">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_ZgHtQO5REfGkUtpw1kJNsg" client="_69OoIO5PEfGkUtpw1kJNsg" supplier="_OR7L8O5QEfGkUtpw1kJNsg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_GqNMoO5QEfGkUtpw1kJNsg" name="Authentication Service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_StrowO5UEfGkUtpw1kJNsg" client="_GqNMoO5QEfGkUtpw1kJNsg" supplier="_4oKRYO5TEfGkUtpw1kJNsg" contract="_4oKRYO5TEfGkUtpw1kJNsg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_HwwlAO5QEfGkUtpw1kJNsg" name="Access Control Service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ocHrIO5UEfGkUtpw1kJNsg" client="_HwwlAO5QEfGkUtpw1kJNsg" supplier="_iYFsIO5UEfGkUtpw1kJNsg" contract="_iYFsIO5UEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_-PctMO5XEfGkUtpw1kJNsg" client="_HwwlAO5QEfGkUtpw1kJNsg" supplier="_xeKogO5WEfGkUtpw1kJNsg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_OR7L8O5QEfGkUtpw1kJNsg" name="API Gateway">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_lQj1cO5REfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_GqNMoO5QEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_GgqkMO5SEfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_Q_JAIO5QEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_cjzZUO5UEfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_4oKRYO5TEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_vFucYO5UEfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_iYFsIO5UEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_BxbtkO5VEfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_3D2wkO5UEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_O_fDQO5VEfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_NFh4AO5VEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_UE_IAO5WEfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_G8e2IO5VEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_4J45oO5WEfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_xeKogO5WEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_SiOfUO5XEfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_DBbD4O5XEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_gWwUQO5ZEfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_VFWAgO5QEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_f2oJEO5hEfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_r6vGEO5fEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_o_Uy8O5hEfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_tcaUMO5fEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_vRO14O5hEfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_vba-kO5fEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_a3UrkO5jEfGkUtpw1kJNsg" name="Interface14"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_Q_JAIO5QEfGkUtpw1kJNsg" name="Subscription and Billing Service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_NFh4AO5VEfGkUtpw1kJNsg" client="_Q_JAIO5QEfGkUtpw1kJNsg" supplier="_G8e2IO5VEfGkUtpw1kJNsg" contract="_G8e2IO5VEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_4Bm5oO5REfGkUtpw1kJNsg" client="_Q_JAIO5QEfGkUtpw1kJNsg" supplier="_HwwlAO5QEfGkUtpw1kJNsg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_VFWAgO5QEfGkUtpw1kJNsg" name="Audit Logging Service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_1bUakO5WEfGkUtpw1kJNsg" client="_VFWAgO5QEfGkUtpw1kJNsg" supplier="_xeKogO5WEfGkUtpw1kJNsg" contract="_xeKogO5WEfGkUtpw1kJNsg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_iNIWIO5QEfGkUtpw1kJNsg" name="Cloud Provisioning Service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_OLyqkO5XEfGkUtpw1kJNsg" client="_iNIWIO5QEfGkUtpw1kJNsg" supplier="_DBbD4O5XEfGkUtpw1kJNsg" contract="_DBbD4O5XEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_LqeWoO5SEfGkUtpw1kJNsg" client="_iNIWIO5QEfGkUtpw1kJNsg" supplier="_r5nCgO5QEfGkUtpw1kJNsg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_r5nCgO5QEfGkUtpw1kJNsg" name="External CloudSoft Infrastructure"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_4oKRYO5TEfGkUtpw1kJNsg" name="IAuthentication"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_iYFsIO5UEfGkUtpw1kJNsg" name="IAccessControl."/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_3D2wkO5UEfGkUtpw1kJNsg" name="ITenantManagement"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_G8e2IO5VEfGkUtpw1kJNsg" name="IBilling"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_Mc4uMO5WEfGkUtpw1kJNsg" client="_NFh4AO5VEfGkUtpw1kJNsg" supplier="_NFh4AO5VEfGkUtpw1kJNsg"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_xeKogO5WEfGkUtpw1kJNsg" name="IAuditLogging"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_DBbD4O5XEfGkUtpw1kJNsg" name="ICloudProvisioning"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_Mb4MIO5XEfGkUtpw1kJNsg" name="Interface29"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_r6vGEO5fEfGkUtpw1kJNsg" name="Student Subsystem">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_4iWb8O5hEfGkUtpw1kJNsg" client="_r6vGEO5fEfGkUtpw1kJNsg" supplier="_VFWAgO5QEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_8fWdAO5hEfGkUtpw1kJNsg" client="_r6vGEO5fEfGkUtpw1kJNsg" supplier="_GqNMoO5QEfGkUtpw1kJNsg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_tcaUMO5fEfGkUtpw1kJNsg" name="Warden Subsystem">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_-xNx8O5hEfGkUtpw1kJNsg" client="_tcaUMO5fEfGkUtpw1kJNsg" supplier="_HwwlAO5QEfGkUtpw1kJNsg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_uckJoO5fEfGkUtpw1kJNsg" name="Accommodation Office Subsystem">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="__-8wYO5hEfGkUtpw1kJNsg" client="_uckJoO5fEfGkUtpw1kJNsg" supplier="_L1t_gO5hEfGkUtpw1kJNsg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_vba-kO5fEfGkUtpw1kJNsg" name="Platform Operator Subsystem Component">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_Buc_IO5iEfGkUtpw1kJNsg" client="_vba-kO5fEfGkUtpw1kJNsg" supplier="_VFWAgO5QEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_rVNk4O5kEfGkUtpw1kJNsg" client="_vba-kO5fEfGkUtpw1kJNsg" supplier="_HwwlAO5QEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_z21AoO5kEfGkUtpw1kJNsg" client="_vba-kO5fEfGkUtpw1kJNsg" supplier="_GqNMoO5QEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_4XiywO5kEfGkUtpw1kJNsg" client="_vba-kO5fEfGkUtpw1kJNsg" supplier="_ZtNeUO5iEfGkUtpw1kJNsg"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_8P16AO5kEfGkUtpw1kJNsg" client="_vba-kO5fEfGkUtpw1kJNsg" supplier="_Q_JAIO5QEfGkUtpw1kJNsg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_L1t_gO5hEfGkUtpw1kJNsg" name="Notification Service"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_rvzWgO5hEfGkUtpw1kJNsg" client="_OR7L8O5QEfGkUtpw1kJNsg" supplier="_uckJoO5fEfGkUtpw1kJNsg"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_ZtNeUO5iEfGkUtpw1kJNsg" name="Tenant Management Service">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_CC9IIO5lEfGkUtpw1kJNsg" client="_ZtNeUO5iEfGkUtpw1kJNsg" supplier="_iNIWIO5QEfGkUtpw1kJNsg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_CIrqwO5nEfGkUtpw1kJNsg" name="AccessControlService">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_NAZygO54EfGkUtpw1kJNsg" name="serviceId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_NM-O4O54EfGkUtpw1kJNsg" name="serviceName" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_jFQJwO54EfGkUtpw1kJNsg" name="checkAccess">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_xJij4O54EfGkUtpw1kJNsg" name="request" type="_Cv_iYO5nEfGkUtpw1kJNsg"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_W93EsO55EfGkUtpw1kJNsg" name="result" type="_KH2gwO5nEfGkUtpw1kJNsg" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_laBowO54EfGkUtpw1kJNsg" name="checkPermission">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_mRvecO55EfGkUtpw1kJNsg" name="operator" type="_JTFb8O5nEfGkUtpw1kJNsg"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_sJQEYO55EfGkUtpw1kJNsg" name="permission" type="_LtK4wO5nEfGkUtpw1kJNsg"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_yaKBwO55EfGkUtpw1kJNsg" name="result" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_m4hAAO54EfGkUtpw1kJNsg" name="assignRole">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_7siMEO55EfGkUtpw1kJNsg" name="&#x9;operator" type="_JTFb8O5nEfGkUtpw1kJNsg"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_CTnNwO56EfGkUtpw1kJNsg" name="role" type="_K-fN0O5nEfGkUtpw1kJNsg"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_WaSoIO56EfGkUtpw1kJNsg" name="result" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_oaDEMO54EfGkUtpw1kJNsg" name="revokeRole">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_eY6rkO56EfGkUtpw1kJNsg" name="operator" type="_JTFb8O5nEfGkUtpw1kJNsg"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_igBD0O56EfGkUtpw1kJNsg" name="&#x9;role" type="_K-fN0O5nEfGkUtpw1kJNsg"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_mMgjsO56EfGkUtpw1kJNsg" name="result" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_QEktUO6oEfGDPIflaAjevg" name="comparePermission" visibility="private">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_WUAEAO6oEfGDPIflaAjevg" name="permissionName">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_bpwnwO6oEfGDPIflaAjevg" name="request" type="_Cv_iYO5nEfGkUtpw1kJNsg"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_gbX8oO6oEfGDPIflaAjevg" name="return " direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_Cv_iYO5nEfGkUtpw1kJNsg" name="AccessRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_OJtO0O52EfGkUtpw1kJNsg" name="requestId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_SxZysO52EfGkUtpw1kJNsg" name="resource" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ZFlGgO52EfGkUtpw1kJNsg" name="action" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_hPRKcO52EfGkUtpw1kJNsg" name="getRequestId">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_kXxzgO52EfGkUtpw1kJNsg" name="return" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_qh7BkO52EfGkUtpw1kJNsg" name="getResource">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_ul4mQO52EfGkUtpw1kJNsg" name="return" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_1OjjYO52EfGkUtpw1kJNsg" name="getAction">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_4KphEO52EfGkUtpw1kJNsg" name="return" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_JTFb8O5nEfGkUtpw1kJNsg" name="Operator">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_4SU0MO5nEfGkUtpw1kJNsg" name="operatorId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_vBvkMO5oEfGkUtpw1kJNsg" name="username" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_35Le8O5oEfGkUtpw1kJNsg" name="isActive" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_1g0D8O5pEfGkUtpw1kJNsg" name="getOperatorId">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_5a5HUO5-EfGkUtpw1kJNsg" name="result" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_XgxF0O5rEfGkUtpw1kJNsg" name="getUsername">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_zrvGwO5rEfGkUtpw1kJNsg" name="result" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_DwhZAO5sEfGkUtpw1kJNsg" name="checkActive">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_PptNgO5sEfGkUtpw1kJNsg" name="checkActive()" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_6Mq30O6lEfGDPIflaAjevg" name="getRoles">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_9HRyUO6mEfGDPIflaAjevg" name="result" type="_K-fN0O5nEfGkUtpw1kJNsg" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_-x2dwO6mEfGDPIflaAjevg" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_-x3E0O6mEfGDPIflaAjevg" name="LiteralUnlimitedNatural1" value="*"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_KH2gwO5nEfGkUtpw1kJNsg" name="AccessDecision">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_BW51QO53EfGkUtpw1kJNsg" name="decisionId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_CH8QoO53EfGkUtpw1kJNsg" name="isAllowed" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Q0rx4O53EfGkUtpw1kJNsg" name="reason" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_eigz0O53EfGkUtpw1kJNsg" name="getDecisionId">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_iWCv0O53EfGkUtpw1kJNsg" name="return" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_vOoL0O53EfGkUtpw1kJNsg" name="checkAllowed">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_w73wwO53EfGkUtpw1kJNsg" name="return" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_663wgO53EfGkUtpw1kJNsg" name="getReason">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_-MhugO53EfGkUtpw1kJNsg" name="return" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_K-fN0O5nEfGkUtpw1kJNsg" name="Role">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_VVnyAO5tEfGkUtpw1kJNsg" name="roleId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_KOZ-QO5zEfGkUtpw1kJNsg" name="roleName" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_fFC18O5zEfGkUtpw1kJNsg" name="description" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_s0Q_AO5zEfGkUtpw1kJNsg" name="getRoleId">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_KQvEEO50EfGkUtpw1kJNsg" name="result " direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_dMPr0O50EfGkUtpw1kJNsg" name="getRoleName">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_kNObQO50EfGkUtpw1kJNsg" name="return" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_urZDQO50EfGkUtpw1kJNsg" name="getRoleDescription">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_5vY8MO50EfGkUtpw1kJNsg" name="return" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Z31MkO6nEfGDPIflaAjevg" name="getPermissions">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_fWYf8O6nEfGDPIflaAjevg" name="return" type="_LtK4wO5nEfGkUtpw1kJNsg" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nwT_UO6nEfGDPIflaAjevg" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nwUmYO6nEfGDPIflaAjevg" name="LiteralUnlimitedNatural1" value="*"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_LtK4wO5nEfGkUtpw1kJNsg" name="Permission">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_STdH4O51EfGkUtpw1kJNsg" name="permissionId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_afLMIO51EfGkUtpw1kJNsg" name="permissionName" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_gUjrIO51EfGkUtpw1kJNsg" name="description" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_mGZG4O51EfGkUtpw1kJNsg" name="getPermissionId">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_qAfk8O51EfGkUtpw1kJNsg" name="return" visibility="public" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_yHm2AO51EfGkUtpw1kJNsg" name="getPermissionName">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_1H_d0O51EfGkUtpw1kJNsg" name="return" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Afru0O52EfGkUtpw1kJNsg" name="getDescription">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_Cjic8O52EfGkUtpw1kJNsg" name="retuen" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_VFT8wO57EfGkUtpw1kJNsg" memberEnd="_VFdGsO57EfGkUtpw1kJNsg _VFh_MO57EfGkUtpw1kJNsg">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VFcfoO57EfGkUtpw1kJNsg" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VFcfoe57EfGkUtpw1kJNsg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_VFdGsO57EfGkUtpw1kJNsg" name="role" type="_K-fN0O5nEfGkUtpw1kJNsg" association="_VFT8wO57EfGkUtpw1kJNsg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_hPzuQO58EfGkUtpw1kJNsg" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_hP0VUO58EfGkUtpw1kJNsg" name="LiteralUnlimitedNatural1" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_VFh_MO57EfGkUtpw1kJNsg" name="operator" type="_JTFb8O5nEfGkUtpw1kJNsg" association="_VFT8wO57EfGkUtpw1kJNsg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_iVwCoO58EfGkUtpw1kJNsg" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_iVwCoe58EfGkUtpw1kJNsg" name="LiteralUnlimitedNatural1" value="*"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_paqP0O58EfGkUtpw1kJNsg" memberEnd="_patTIu58EfGkUtpw1kJNsg _paxkkO58EfGkUtpw1kJNsg">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_patTIO58EfGkUtpw1kJNsg" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_patTIe58EfGkUtpw1kJNsg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_patTIu58EfGkUtpw1kJNsg" name="permission" type="_LtK4wO5nEfGkUtpw1kJNsg" association="_paqP0O58EfGkUtpw1kJNsg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6Lbo4O59EfGkUtpw1kJNsg" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6LcP8O59EfGkUtpw1kJNsg" name="LiteralUnlimitedNatural1" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_paxkkO58EfGkUtpw1kJNsg" name="role" type="_K-fN0O5nEfGkUtpw1kJNsg" association="_paqP0O58EfGkUtpw1kJNsg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6xQSwO59EfGkUtpw1kJNsg" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6xQSwe59EfGkUtpw1kJNsg" name="LiteralUnlimitedNatural1" value="*"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_0hmIAO58EfGkUtpw1kJNsg" client="_CIrqwO5nEfGkUtpw1kJNsg" supplier="_JTFb8O5nEfGkUtpw1kJNsg"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Vb-eYO59EfGkUtpw1kJNsg" memberEnd="_VcBhsu59EfGkUtpw1kJNsg _VcFzIO59EfGkUtpw1kJNsg">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VcBhsO59EfGkUtpw1kJNsg" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VcBhse59EfGkUtpw1kJNsg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_VcBhsu59EfGkUtpw1kJNsg" name="accessrequest" type="_Cv_iYO5nEfGkUtpw1kJNsg" association="_Vb-eYO59EfGkUtpw1kJNsg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_hIlygO6pEfGDPIflaAjevg" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_hIlyge6pEfGDPIflaAjevg" name="LiteralUnlimitedNatural1" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_VcFzIO59EfGkUtpw1kJNsg" name="operator" type="_JTFb8O5nEfGkUtpw1kJNsg" association="_Vb-eYO59EfGkUtpw1kJNsg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_iDwaQO6pEfGDPIflaAjevg" name="LiteralInteger1" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_iDwaQe6pEfGDPIflaAjevg" name="LiteralUnlimitedNatural1" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_W_5IMO59EfGkUtpw1kJNsg" memberEnd="_W_8yku59EfGkUtpw1kJNsg _XABEAO59EfGkUtpw1kJNsg">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_W_8ykO59EfGkUtpw1kJNsg" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_W_8yke59EfGkUtpw1kJNsg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_W_8yku59EfGkUtpw1kJNsg" name="accessdecision" type="_KH2gwO5nEfGkUtpw1kJNsg" association="_W_5IMO59EfGkUtpw1kJNsg"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_XABEAO59EfGkUtpw1kJNsg" name="accessrequest" type="_Cv_iYO5nEfGkUtpw1kJNsg" association="_W_5IMO59EfGkUtpw1kJNsg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_Z8v64O59EfGkUtpw1kJNsg" client="_CIrqwO5nEfGkUtpw1kJNsg" supplier="_LtK4wO5nEfGkUtpw1kJNsg"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_dke2kO59EfGkUtpw1kJNsg" client="_CIrqwO5nEfGkUtpw1kJNsg" supplier="_KH2gwO5nEfGkUtpw1kJNsg"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_f9MaYO59EfGkUtpw1kJNsg" client="_CIrqwO5nEfGkUtpw1kJNsg" supplier="_K-fN0O5nEfGkUtpw1kJNsg"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_fqbZ8O5-EfGkUtpw1kJNsg" memberEnd="_fqedQe5-EfGkUtpw1kJNsg _fqiusO5-EfGkUtpw1kJNsg">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_fqd2MO5-EfGkUtpw1kJNsg" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_fqedQO5-EfGkUtpw1kJNsg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_fqedQe5-EfGkUtpw1kJNsg" name="accessdecision" type="_KH2gwO5nEfGkUtpw1kJNsg" association="_fqbZ8O5-EfGkUtpw1kJNsg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_sQW_sO5-EfGkUtpw1kJNsg" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_sQW_se5-EfGkUtpw1kJNsg" name="LiteralUnlimitedNatural1" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_fqiusO5-EfGkUtpw1kJNsg" name="accessrequest" type="_Cv_iYO5nEfGkUtpw1kJNsg" association="_fqbZ8O5-EfGkUtpw1kJNsg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_rfu0AO5-EfGkUtpw1kJNsg" name="LiteralInteger1" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_rfu0Ae5-EfGkUtpw1kJNsg" name="LiteralUnlimitedNatural1" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_cH3AMO6AEfGkUtpw1kJNsg" name="">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_cJYDIO6AEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.end">
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_TWrB8O6BEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_TWolsO6BEfGkUtpw1kJNsg _TWYHAO6BEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_TWuFQO6BEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_TWrB8e6BEfGkUtpw1kJNsg _TWYHAO6BEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_bG3AwO6BEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_bG1LkO6BEfGkUtpw1kJNsg _bGtPwO6BEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_bG5dAO6BEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_bG3Awe6BEfGkUtpw1kJNsg _bGtPwO6BEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_86pEUO6BEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_86moEO6BEfGkUtpw1kJNsg _86MYYO6BEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_86q5gO6BEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_86pEUe6BEfGkUtpw1kJNsg _86MYYO6BEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_4okRge6JEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_4ognIO6JEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_4ok4kO6JEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_4okRgO6JEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_uJ2JgO6BEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_uJsYgu6BEfGkUtpw1kJNsg _uJQToO6BEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_uJ2Jgu6BEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_uJ2Jge6BEfGkUtpw1kJNsg _uJQToO6BEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_O1XkgO6CEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_O1VvUO6CEfGkUtpw1kJNsg _O1SE8O6CEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_O1aAwO6CEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_O1Xkge6CEfGkUtpw1kJNsg _O1SE8O6CEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_z_bK4O6DEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_z_XggO6DEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_z_bK4u6DEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_z_aj0O6DEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_ghMtEO6CEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_ghK34O6CEfGkUtpw1kJNsg _ghDjIO6CEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_ghPJUO6CEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_ghMtEe6CEfGkUtpw1kJNsg _ghDjIO6CEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_ghaIcO6CEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_ghXsMO6CEfGkUtpw1kJNsg _ghIboO6CEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_ghcksO6CEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_ghaIce6CEfGkUtpw1kJNsg _ghIboO6CEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_b6ToMO6HEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_b6PWwO6HEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_b6ToMu6HEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_b6TBIO6HEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_0t1lge6CEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_0t1lgO6CEfGkUtpw1kJNsg _0tsbkO6CEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_0t1lg-6CEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_0t1lgu6CEfGkUtpw1kJNsg _0tsbkO6CEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_0t_Wge6CEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_0t_WgO6CEfGkUtpw1kJNsg _0tsbku6CEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_0t_Wg-6CEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_0t_Wgu6CEfGkUtpw1kJNsg _0tsbku6CEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_jtqfsO6bEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_jtm1UO6bEfGkUtpw1kJNsg _jtb2MO6bEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_jtuxIO6bEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_jtrGwO6bEfGkUtpw1kJNsg _jtb2MO6bEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_jt_24O6bEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_jt8MgO6bEfGkUtpw1kJNsg _jtjK8O6bEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_juEvYO6bEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_jt_24e6bEfGkUtpw1kJNsg _jtjK8O6bEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_kAv6IO6jEfGDPIflaAjevg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_kAusAO6jEfGDPIflaAjevg _kAT1QO6jEfGDPIflaAjevg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_kAwhMe6jEfGDPIflaAjevg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_kAwhMO6jEfGDPIflaAjevg _kAT1QO6jEfGDPIflaAjevg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_b6ToM-6HEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_b6PWwO6HEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_z_bK4-6DEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_z_XggO6DEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_LZPNIO6IEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_LZKUoO6IEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_LZPNIu6IEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_LZOmEO6IEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_GXN3AO6DEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_GXKMoO6DEfGkUtpw1kJNsg _GXHJUO6DEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_GXQTQO6DEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_GXN3Ae6DEfGkUtpw1kJNsg _GXHJUO6DEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_ceI4kO6IEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_ceEnIO6IEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_O8XH4O6DEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_O8UroO6DEfGkUtpw1kJNsg _O8RoUO6DEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_O8ZkIO6DEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_O8XH4e6DEfGkUtpw1kJNsg _O8RoUO6DEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_LZPNI-6IEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_LZKUoO6IEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_4_1FgO6KEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_4_w0EO6KEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_XdD9oO6DEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_XdA6UO6DEfGkUtpw1kJNsg _Xc93AO6DEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_XdHA8O6DEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_XdD9oe6DEfGkUtpw1kJNsg _Xc93AO6DEfGkUtpw1kJNsg"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_4ok4ke6JEfGkUtpw1kJNsg" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_4ognIO6JEfGkUtpw1kJNsg"/>
+    </eAnnotations>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_lYdo4O6AEfGkUtpw1kJNsg" name="Operator" coveredBy="_TWolsO6BEfGkUtpw1kJNsg _bG3Awe6BEfGkUtpw1kJNsg _86moEO6BEfGkUtpw1kJNsg _4ognIO6JEfGkUtpw1kJNsg _4okRgO6JEfGkUtpw1kJNsg _uJ2Jge6BEfGkUtpw1kJNsg _O1VvUO6CEfGkUtpw1kJNsg _LZKUoO6IEfGkUtpw1kJNsg _LZOmEO6IEfGkUtpw1kJNsg _GXN3Ae6DEfGkUtpw1kJNsg _ceEnIO6IEfGkUtpw1kJNsg _O8XH4e6DEfGkUtpw1kJNsg _4_w0EO6KEfGkUtpw1kJNsg _XdD9oe6DEfGkUtpw1kJNsg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_uTCXMO6AEfGkUtpw1kJNsg" name="AccessControlService" coveredBy="_TWrB8e6BEfGkUtpw1kJNsg _bG1LkO6BEfGkUtpw1kJNsg _86pEUe6BEfGkUtpw1kJNsg _4ognIO6JEfGkUtpw1kJNsg _4okRgO6JEfGkUtpw1kJNsg _uJsYgu6BEfGkUtpw1kJNsg _O1Xkge6CEfGkUtpw1kJNsg _z_XggO6DEfGkUtpw1kJNsg _z_aj0O6DEfGkUtpw1kJNsg _ghK34O6CEfGkUtpw1kJNsg _ghaIce6CEfGkUtpw1kJNsg _b6PWwO6HEfGkUtpw1kJNsg _b6TBIO6HEfGkUtpw1kJNsg _0t1lgO6CEfGkUtpw1kJNsg _0t_Wgu6CEfGkUtpw1kJNsg _jtm1UO6bEfGkUtpw1kJNsg _jtrGwO6bEfGkUtpw1kJNsg _jtfgkO6bEfGkUtpw1kJNsg _jt8MgO6bEfGkUtpw1kJNsg _jt_24e6bEfGkUtpw1kJNsg _kAusAO6jEfGDPIflaAjevg _kAwhMO6jEfGDPIflaAjevg _LZKUoO6IEfGkUtpw1kJNsg _LZOmEO6IEfGkUtpw1kJNsg _GXKMoO6DEfGkUtpw1kJNsg _ceEnIO6IEfGkUtpw1kJNsg _O8UroO6DEfGkUtpw1kJNsg _4_w0EO6KEfGkUtpw1kJNsg _XdA6UO6DEfGkUtpw1kJNsg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_v5rk4O6AEfGkUtpw1kJNsg" name="Role" coveredBy="_4ognIO6JEfGkUtpw1kJNsg _4okRgO6JEfGkUtpw1kJNsg _z_XggO6DEfGkUtpw1kJNsg _z_aj0O6DEfGkUtpw1kJNsg _ghMtEe6CEfGkUtpw1kJNsg _ghF_YO6CEfGkUtpw1kJNsg _ghXsMO6CEfGkUtpw1kJNsg _b6PWwO6HEfGkUtpw1kJNsg _b6TBIO6HEfGkUtpw1kJNsg _4_w0EO6KEfGkUtpw1kJNsg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_wrs3sO6AEfGkUtpw1kJNsg" name="Permission" coveredBy="_4ognIO6JEfGkUtpw1kJNsg _4okRgO6JEfGkUtpw1kJNsg _z_XggO6DEfGkUtpw1kJNsg _z_aj0O6DEfGkUtpw1kJNsg _b6PWwO6HEfGkUtpw1kJNsg _b6TBIO6HEfGkUtpw1kJNsg _0t1lgu6CEfGkUtpw1kJNsg _0tsbke6CEfGkUtpw1kJNsg _0t_WgO6CEfGkUtpw1kJNsg _4_w0EO6KEfGkUtpw1kJNsg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_TWolsO6BEfGkUtpw1kJNsg" name="AccessMessage01Send" covered="_lYdo4O6AEfGkUtpw1kJNsg" message="_TWYHAO6BEfGkUtpw1kJNsg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_TWrB8e6BEfGkUtpw1kJNsg" name="AccessMessage01Receive" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_TWYHAO6BEfGkUtpw1kJNsg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_bG1LkO6BEfGkUtpw1kJNsg" name="AccessMessage02Send" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_bGtPwO6BEfGkUtpw1kJNsg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_bG3Awe6BEfGkUtpw1kJNsg" name="AccessMessage02Receive" covered="_lYdo4O6AEfGkUtpw1kJNsg" message="_bGtPwO6BEfGkUtpw1kJNsg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_86moEO6BEfGkUtpw1kJNsg" name="Message2sendEvent" covered="_lYdo4O6AEfGkUtpw1kJNsg" message="_86MYYO6BEfGkUtpw1kJNsg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_86pEUe6BEfGkUtpw1kJNsg" name="Message2receiveEvent" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_86MYYO6BEfGkUtpw1kJNsg"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_4ognIO6JEfGkUtpw1kJNsg" name="CombinedFragment3" covered="_v5rk4O6AEfGkUtpw1kJNsg _wrs3sO6AEfGkUtpw1kJNsg _uTCXMO6AEfGkUtpw1kJNsg _lYdo4O6AEfGkUtpw1kJNsg" interactionOperator="alt">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_4okRgO6JEfGkUtpw1kJNsg" name="InteractionOperand1" covered="_v5rk4O6AEfGkUtpw1kJNsg _wrs3sO6AEfGkUtpw1kJNsg _uTCXMO6AEfGkUtpw1kJNsg _lYdo4O6AEfGkUtpw1kJNsg">
+        <ownedComment xmi:type="uml:Comment" xmi:id="__Jl6QO6kEfGDPIflaAjevg">
+          <body>permissionFound = false&#xD;
+&#xD;
+</body>
+        </ownedComment>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_uJsYgu6BEfGkUtpw1kJNsg" name="Message1sendEvent" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_uJQToO6BEfGkUtpw1kJNsg"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_uJ2Jge6BEfGkUtpw1kJNsg" name="AccessMessage01Receive" covered="_lYdo4O6AEfGkUtpw1kJNsg" message="_uJQToO6BEfGkUtpw1kJNsg"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_O1VvUO6CEfGkUtpw1kJNsg" name="AccessMessage01Send" covered="_lYdo4O6AEfGkUtpw1kJNsg" message="_O1SE8O6CEfGkUtpw1kJNsg"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_O1Xkge6CEfGkUtpw1kJNsg" name="AccessMessage02Receive" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_O1SE8O6CEfGkUtpw1kJNsg"/>
+        <fragment xmi:type="uml:CombinedFragment" xmi:id="_z_XggO6DEfGkUtpw1kJNsg" name="CombinedFragment1" covered="_v5rk4O6AEfGkUtpw1kJNsg _wrs3sO6AEfGkUtpw1kJNsg _uTCXMO6AEfGkUtpw1kJNsg" interactionOperator="loop">
+          <operand xmi:type="uml:InteractionOperand" xmi:id="_z_aj0O6DEfGkUtpw1kJNsg" name="InteractionOperand1" covered="_v5rk4O6AEfGkUtpw1kJNsg _wrs3sO6AEfGkUtpw1kJNsg _uTCXMO6AEfGkUtpw1kJNsg">
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ghK34O6CEfGkUtpw1kJNsg" name="Message1sendEvent" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_ghDjIO6CEfGkUtpw1kJNsg"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ghMtEe6CEfGkUtpw1kJNsg" name="Message1receiveEvent" covered="_v5rk4O6AEfGkUtpw1kJNsg" message="_ghDjIO6CEfGkUtpw1kJNsg"/>
+            <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_ghF_YO6CEfGkUtpw1kJNsg" name="BehaviorExecutionSpecification1" covered="_v5rk4O6AEfGkUtpw1kJNsg" finish="_ghXsMO6CEfGkUtpw1kJNsg" start="_ghMtEe6CEfGkUtpw1kJNsg"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ghXsMO6CEfGkUtpw1kJNsg" name="Message2sendEvent" covered="_v5rk4O6AEfGkUtpw1kJNsg" message="_ghIboO6CEfGkUtpw1kJNsg"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ghaIce6CEfGkUtpw1kJNsg" name="Message2receiveEvent" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_ghIboO6CEfGkUtpw1kJNsg"/>
+            <fragment xmi:type="uml:CombinedFragment" xmi:id="_b6PWwO6HEfGkUtpw1kJNsg" name="CombinedFragment2" covered="_v5rk4O6AEfGkUtpw1kJNsg _wrs3sO6AEfGkUtpw1kJNsg _uTCXMO6AEfGkUtpw1kJNsg" interactionOperator="loop">
+              <operand xmi:type="uml:InteractionOperand" xmi:id="_b6TBIO6HEfGkUtpw1kJNsg" name="InteractionOperand1" covered="_v5rk4O6AEfGkUtpw1kJNsg _wrs3sO6AEfGkUtpw1kJNsg _uTCXMO6AEfGkUtpw1kJNsg">
+                <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0t1lgO6CEfGkUtpw1kJNsg" name="AccessMessage09Send" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_0tsbkO6CEfGkUtpw1kJNsg"/>
+                <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0t1lgu6CEfGkUtpw1kJNsg" name="AccessMessage09Receive" covered="_wrs3sO6AEfGkUtpw1kJNsg" message="_0tsbkO6CEfGkUtpw1kJNsg"/>
+                <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_0tsbke6CEfGkUtpw1kJNsg" name="BehaviorExecutionSpecification2" covered="_wrs3sO6AEfGkUtpw1kJNsg" finish="_0t_WgO6CEfGkUtpw1kJNsg" start="_0t1lgu6CEfGkUtpw1kJNsg"/>
+                <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0t_WgO6CEfGkUtpw1kJNsg" name="AccessMessage03Send" covered="_wrs3sO6AEfGkUtpw1kJNsg" message="_0tsbku6CEfGkUtpw1kJNsg"/>
+                <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0t_Wgu6CEfGkUtpw1kJNsg" name="AccessEvent10Receive" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_0tsbku6CEfGkUtpw1kJNsg"/>
+                <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_jtm1UO6bEfGkUtpw1kJNsg" name="AccessMessage04Send" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_jtb2MO6bEfGkUtpw1kJNsg"/>
+                <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_jtrGwO6bEfGkUtpw1kJNsg" name="AccessMessage04Receive" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_jtb2MO6bEfGkUtpw1kJNsg"/>
+                <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_jtfgkO6bEfGkUtpw1kJNsg" name="BehaviorExecutionSpecification1" covered="_uTCXMO6AEfGkUtpw1kJNsg" finish="_jt8MgO6bEfGkUtpw1kJNsg" start="_jtrGwO6bEfGkUtpw1kJNsg"/>
+                <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_jt8MgO6bEfGkUtpw1kJNsg" name="Message2sendEvent" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_jtjK8O6bEfGkUtpw1kJNsg"/>
+                <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_jt_24e6bEfGkUtpw1kJNsg" name="Message2receiveEvent" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_jtjK8O6bEfGkUtpw1kJNsg"/>
+                <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_kAusAO6jEfGDPIflaAjevg" name="Message1sendEvent" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_kAT1QO6jEfGDPIflaAjevg"/>
+                <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_kAwhMO6jEfGDPIflaAjevg" name="Message1receiveEvent" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_kAT1QO6jEfGDPIflaAjevg"/>
+                <guard xmi:type="uml:InteractionConstraint" xmi:id="_b6ToMe6HEfGkUtpw1kJNsg" name="guard">
+                  <specification xmi:type="uml:OpaqueExpression" xmi:id="_l5LFEO6HEfGkUtpw1kJNsg" name="OpaqueExpression1">
+                    <language>natural language</language>
+                    <body>more permissions remain</body>
+                  </specification>
+                </guard>
+              </operand>
+            </fragment>
+            <guard xmi:type="uml:InteractionConstraint" xmi:id="_z_bK4e6DEfGkUtpw1kJNsg" name="guard">
+              <specification xmi:type="uml:OpaqueExpression" xmi:id="_PLY7AO6GEfGkUtpw1kJNsg" name="OpaqueExpression1">
+                <language>natural language</language>
+                <body>more assigned roles remain</body>
+              </specification>
+            </guard>
+          </operand>
+        </fragment>
+        <fragment xmi:type="uml:CombinedFragment" xmi:id="_LZKUoO6IEfGkUtpw1kJNsg" name="CombinedFragment2" covered="_uTCXMO6AEfGkUtpw1kJNsg _lYdo4O6AEfGkUtpw1kJNsg" interactionOperator="alt">
+          <operand xmi:type="uml:InteractionOperand" xmi:id="_LZOmEO6IEfGkUtpw1kJNsg" name="InteractionOperand1" covered="_uTCXMO6AEfGkUtpw1kJNsg _lYdo4O6AEfGkUtpw1kJNsg">
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_GXKMoO6DEfGkUtpw1kJNsg" name="Message1sendEvent" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_GXHJUO6DEfGkUtpw1kJNsg"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_GXN3Ae6DEfGkUtpw1kJNsg" name="Message1receiveEvent" covered="_lYdo4O6AEfGkUtpw1kJNsg" message="_GXHJUO6DEfGkUtpw1kJNsg"/>
+            <guard xmi:type="uml:InteractionConstraint" xmi:id="_LZPNIe6IEfGkUtpw1kJNsg" name="guard">
+              <specification xmi:type="uml:OpaqueExpression" xmi:id="_iUscQO6IEfGkUtpw1kJNsg" name="OpaqueExpression1">
+                <language>natural language</language>
+                <body>permissionFound = true&#xD;
+</body>
+              </specification>
+            </guard>
+          </operand>
+          <operand xmi:type="uml:InteractionOperand" xmi:id="_ceEnIO6IEfGkUtpw1kJNsg" name="InteractionOperand2" covered="_uTCXMO6AEfGkUtpw1kJNsg _lYdo4O6AEfGkUtpw1kJNsg">
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_O8UroO6DEfGkUtpw1kJNsg" name="Message1sendEvent" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_O8RoUO6DEfGkUtpw1kJNsg"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_O8XH4e6DEfGkUtpw1kJNsg" name="Message1receiveEvent" covered="_lYdo4O6AEfGkUtpw1kJNsg" message="_O8RoUO6DEfGkUtpw1kJNsg"/>
+            <guard xmi:type="uml:InteractionConstraint" xmi:id="_ceIRgO6IEfGkUtpw1kJNsg" name="guard">
+              <specification xmi:type="uml:OpaqueExpression" xmi:id="_pZRSQO6IEfGkUtpw1kJNsg" name="OpaqueExpression1">
+                <language>natural</language>
+                <body>else&#xD;
+</body>
+              </specification>
+            </guard>
+          </operand>
+        </fragment>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_4okRgu6JEfGkUtpw1kJNsg" name="guard">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="_BE02sO6LEfGkUtpw1kJNsg" name="OpaqueExpression1">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+            <language>natural language</language>
+            <body>active = true</body>
+          </specification>
+        </guard>
+      </operand>
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_4_w0EO6KEfGkUtpw1kJNsg" name="InteractionOperand2" covered="_v5rk4O6AEfGkUtpw1kJNsg _wrs3sO6AEfGkUtpw1kJNsg _uTCXMO6AEfGkUtpw1kJNsg _lYdo4O6AEfGkUtpw1kJNsg">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_XdA6UO6DEfGkUtpw1kJNsg" name="Message1sendEvent" covered="_uTCXMO6AEfGkUtpw1kJNsg" message="_Xc93AO6DEfGkUtpw1kJNsg"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_XdD9oe6DEfGkUtpw1kJNsg" name="Message1receiveEvent" covered="_lYdo4O6AEfGkUtpw1kJNsg" message="_Xc93AO6DEfGkUtpw1kJNsg"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_4_0ecO6KEfGkUtpw1kJNsg" name="guard">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="_IoT2QO6LEfGkUtpw1kJNsg" name="OpaqueExpression1">
+            <language>natural language</language>
+            <body>else</body>
+          </specification>
+        </guard>
+      </operand>
+    </fragment>
+    <message xmi:type="uml:Message" xmi:id="_TWYHAO6BEfGkUtpw1kJNsg" name="checkAccess" receiveEvent="_TWrB8e6BEfGkUtpw1kJNsg" sendEvent="_TWolsO6BEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_bGtPwO6BEfGkUtpw1kJNsg" name="checkActive" receiveEvent="_bG3Awe6BEfGkUtpw1kJNsg" sendEvent="_bG1LkO6BEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_uJQToO6BEfGkUtpw1kJNsg" name="getRoles()" receiveEvent="_uJ2Jge6BEfGkUtpw1kJNsg" sendEvent="_uJsYgu6BEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_86MYYO6BEfGkUtpw1kJNsg" name="active: Boolean" messageSort="reply" receiveEvent="_86pEUe6BEfGkUtpw1kJNsg" sendEvent="_86moEO6BEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_O1SE8O6CEfGkUtpw1kJNsg" name="roles" messageSort="reply" receiveEvent="_O1Xkge6CEfGkUtpw1kJNsg" sendEvent="_O1VvUO6CEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_ghDjIO6CEfGkUtpw1kJNsg" name="getPermissions()" receiveEvent="_ghMtEe6CEfGkUtpw1kJNsg" sendEvent="_ghK34O6CEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_ghIboO6CEfGkUtpw1kJNsg" name="permissions" messageSort="reply" receiveEvent="_ghaIce6CEfGkUtpw1kJNsg" sendEvent="_ghXsMO6CEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_0tsbkO6CEfGkUtpw1kJNsg" name="getPermissionName()" receiveEvent="_0t1lgu6CEfGkUtpw1kJNsg" sendEvent="_0t1lgO6CEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_0tsbku6CEfGkUtpw1kJNsg" name="permissionName: String" messageSort="reply" receiveEvent="_0t_Wgu6CEfGkUtpw1kJNsg" sendEvent="_0t_WgO6CEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_GXHJUO6DEfGkUtpw1kJNsg" name="decision (allowed = true)" messageSort="reply" receiveEvent="_GXN3Ae6DEfGkUtpw1kJNsg" sendEvent="_GXKMoO6DEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_O8RoUO6DEfGkUtpw1kJNsg" name="decision (allowed = false)" messageSort="reply" receiveEvent="_O8XH4e6DEfGkUtpw1kJNsg" sendEvent="_O8UroO6DEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_Xc93AO6DEfGkUtpw1kJNsg" name="decision (allowed = false, reason = &quot;Inactive operator&quot;)" messageSort="reply" receiveEvent="_XdD9oe6DEfGkUtpw1kJNsg" sendEvent="_XdA6UO6DEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_jtb2MO6bEfGkUtpw1kJNsg" name="comparePermission(permissionName, request)" receiveEvent="_jtrGwO6bEfGkUtpw1kJNsg" sendEvent="_jtm1UO6bEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_jtjK8O6bEfGkUtpw1kJNsg" name="matched: Boolean" messageSort="reply" receiveEvent="_jt_24e6bEfGkUtpw1kJNsg" sendEvent="_jt8MgO6bEfGkUtpw1kJNsg"/>
+    <message xmi:type="uml:Message" xmi:id="_kAT1QO6jEfGDPIflaAjevg" name="permissionFound = permissionFound OR matched" receiveEvent="_kAwhMO6jEfGDPIflaAjevg" sendEvent="_kAusAO6jEfGDPIflaAjevg"/>
+  </packagedElement>
+  <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_GFmhYO5pEfGkUtpw1kJNsg">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_GFsoAO5pEfGkUtpw1kJNsg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+      <references xmi:type="ecore:EPackage" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_Kv8EIKFXEeS_KNX0nfvIVQ"/>
+    </eAnnotations>
+    <appliedProfile xmi:type="uml:Profile" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#ActionLanguage"/>
+  </profileApplication>
 </uml:Model>
