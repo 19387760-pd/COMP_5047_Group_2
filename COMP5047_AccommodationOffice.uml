@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_yA8sEOjdEfGNz7EJcsuHgA" name="COMP5047_AccommodationOffice">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_yFWq8OjdEfGNz7EJcsuHgA">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_7v2WIOjkEfGNz7EJcsuHgA" name="Student"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_9UBeoOjkEfGNz7EJcsuHgA" name="Accomodation Office Staff"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_ABmfMOjlEfGNz7EJcsuHgA" name="University Student Information System"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_ShaCYOjlEfGNz7EJcsuHgA" name="Manage Application Rules and Quotas"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_X57JwOjmEfGNz7EJcsuHgA" name="Submit Accommodation Application"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_ZkHasOjmEfGNz7EJcsuHgA" name="Verify Student Enrolment"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_cS58MOjmEfGNz7EJcsuHgA" name="Process Accomadation Applicaton">
+    <include xmi:type="uml:Include" xmi:id="_14lToOmbEfGt1NYIdxW-jA" addition="_ZkHasOjmEfGNz7EJcsuHgA"/>
+    <include xmi:type="uml:Include" xmi:id="_2oH6MOmbEfGt1NYIdxW-jA" addition="_gSaesOjmEfGNz7EJcsuHgA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_gSaesOjmEfGNz7EJcsuHgA" name="Record Application Decison"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_k4JTsOjmEfGNz7EJcsuHgA" name="Submit Room Transfer Request"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_oq_6QOjmEfGNz7EJcsuHgA" name="Check Room Category Compatibility"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_rQPeMOjmEfGNz7EJcsuHgA" name="Calculate Rent Adjustment"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_310TEOjwEfGNz7EJcsuHgA"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_NkAZYOmXEfGt1NYIdxW-jA" name="Process Room Transfer Request">
+    <include xmi:type="uml:Include" xmi:id="_y5jWsOmbEfGt1NYIdxW-jA" addition="_oq_6QOjmEfGNz7EJcsuHgA"/>
+    <include xmi:type="uml:Include" xmi:id="_zpnhsOmbEfGt1NYIdxW-jA" addition="_rQPeMOjmEfGNz7EJcsuHgA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_IqFAkOmYEfGt1NYIdxW-jA" memberEnd="_IqJSAOmYEfGt1NYIdxW-jA _IqMVUOmYEfGt1NYIdxW-jA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_IqHc0OmYEfGt1NYIdxW-jA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_IqID4OmYEfGt1NYIdxW-jA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_IqJSAOmYEfGt1NYIdxW-jA" name="student" type="_7v2WIOjkEfGNz7EJcsuHgA" association="_IqFAkOmYEfGt1NYIdxW-jA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_IqMVUOmYEfGt1NYIdxW-jA" name="submit accommodation application" type="_X57JwOjmEfGNz7EJcsuHgA" association="_IqFAkOmYEfGt1NYIdxW-jA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_U8iQsOmYEfGt1NYIdxW-jA" memberEnd="_U8i3wumYEfGt1NYIdxW-jA _U8i3w-mYEfGt1NYIdxW-jA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_U8i3wOmYEfGt1NYIdxW-jA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_U8i3wemYEfGt1NYIdxW-jA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_U8i3wumYEfGt1NYIdxW-jA" name="verify student enrolment" type="_ZkHasOjmEfGNz7EJcsuHgA" association="_U8iQsOmYEfGt1NYIdxW-jA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_U8i3w-mYEfGt1NYIdxW-jA" name="university student information system" type="_ABmfMOjlEfGNz7EJcsuHgA" association="_U8iQsOmYEfGt1NYIdxW-jA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_WVijoOmbEfGt1NYIdxW-jA" memberEnd="_WVjKsumbEfGt1NYIdxW-jA _WVjxwOmbEfGt1NYIdxW-jA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_WVjKsOmbEfGt1NYIdxW-jA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_WVjKsembEfGt1NYIdxW-jA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_WVjKsumbEfGt1NYIdxW-jA" name="manage application rules and quotas" type="_ShaCYOjlEfGNz7EJcsuHgA" association="_WVijoOmbEfGt1NYIdxW-jA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_WVjxwOmbEfGt1NYIdxW-jA" name="accomodation office staff" type="_9UBeoOjkEfGNz7EJcsuHgA" association="_WVijoOmbEfGt1NYIdxW-jA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_DTKCYOmcEfGt1NYIdxW-jA" memberEnd="_DTKpcumcEfGt1NYIdxW-jA _DTKpc-mcEfGt1NYIdxW-jA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_DTKpcOmcEfGt1NYIdxW-jA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_DTKpcemcEfGt1NYIdxW-jA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_DTKpcumcEfGt1NYIdxW-jA" type="_WVijoOmbEfGt1NYIdxW-jA" association="_DTKCYOmcEfGt1NYIdxW-jA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_DTKpc-mcEfGt1NYIdxW-jA" name="process accomadation applicaton" type="_cS58MOjmEfGNz7EJcsuHgA" association="_DTKCYOmcEfGt1NYIdxW-jA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_FU7s4OmcEfGt1NYIdxW-jA" memberEnd="_FU8T8umcEfGt1NYIdxW-jA _FU8T8-mcEfGt1NYIdxW-jA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_FU8T8OmcEfGt1NYIdxW-jA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_FU8T8emcEfGt1NYIdxW-jA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_FU8T8umcEfGt1NYIdxW-jA" name="accomodation office staff" type="_9UBeoOjkEfGNz7EJcsuHgA" association="_FU7s4OmcEfGt1NYIdxW-jA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_FU8T8-mcEfGt1NYIdxW-jA" name="process room transfer request" type="_NkAZYOmXEfGt1NYIdxW-jA" association="_FU7s4OmcEfGt1NYIdxW-jA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_LTcn0OmeEfGt1NYIdxW-jA" name="2Process Accommodation Application" node="_5Y8pwOmgEfGt1NYIdxW-jA _A8G5MOmhEfGt1NYIdxW-jA _FmVzsOmhEfGt1NYIdxW-jA _Mau4oOmhEfGt1NYIdxW-jA _PEqIQOmhEfGt1NYIdxW-jA _RH3WIOmhEfGt1NYIdxW-jA _SzhmsOmhEfGt1NYIdxW-jA _VR01IOmhEfGt1NYIdxW-jA _aiD_sOmhEfGt1NYIdxW-jA _PaxswOmiEfGt1NYIdxW-jA _sPKdsO7-EfGcj-Tv3p7dxg _dG1hwO8AEfGcj-Tv3p7dxg _92RMYO8AEfGcj-Tv3p7dxg _EFV9wO8BEfGcj-Tv3p7dxg _F4AOMO8BEfGcj-Tv3p7dxg _HqEowO8BEfGcj-Tv3p7dxg _Lk3DUO8BEfGcj-Tv3p7dxg _xYvfQO8BEfGcj-Tv3p7dxg _2iVPQO8BEfGcj-Tv3p7dxg _KqU4QO8CEfGcj-Tv3p7dxg _SkCxEO8DEfGcj-Tv3p7dxg" group="_cbiKIOmeEfGt1NYIdxW-jA _8J6ncOmeEfGt1NYIdxW-jA _PZrA4OmfEfGt1NYIdxW-jA">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_i1n-oO8CEfGcj-Tv3p7dxg" inPartition="_cbiKIOmeEfGt1NYIdxW-jA" target="_dG1hwO8AEfGcj-Tv3p7dxg" source="_sPKdsO7-EfGcj-Tv3p7dxg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_kacnYO8CEfGcj-Tv3p7dxg" inPartition="_cbiKIOmeEfGt1NYIdxW-jA" target="_5Y8pwOmgEfGt1NYIdxW-jA" source="_dG1hwO8AEfGcj-Tv3p7dxg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_p2ag0O8CEfGcj-Tv3p7dxg" inPartition="_cbiKIOmeEfGt1NYIdxW-jA" target="_A8G5MOmhEfGt1NYIdxW-jA" source="_5Y8pwOmgEfGt1NYIdxW-jA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_slNpYO8CEfGcj-Tv3p7dxg" target="_92RMYO8AEfGcj-Tv3p7dxg" source="_A8G5MOmhEfGt1NYIdxW-jA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_uFV_YO8CEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA" target="_xYvfQO8BEfGcj-Tv3p7dxg" source="_92RMYO8AEfGcj-Tv3p7dxg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_yrviwO8CEfGcj-Tv3p7dxg" name="[Yes]" inPartition="_8J6ncOmeEfGt1NYIdxW-jA" target="_Mau4oOmhEfGt1NYIdxW-jA" source="_xYvfQO8BEfGcj-Tv3p7dxg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_3AZ14O8CEfGcj-Tv3p7dxg" name="[No]" target="_dG1hwO8AEfGcj-Tv3p7dxg" source="_xYvfQO8BEfGcj-Tv3p7dxg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Itgw0O8DEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA" target="_PEqIQOmhEfGt1NYIdxW-jA" source="_Mau4oOmhEfGt1NYIdxW-jA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_J-AIUO8DEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA" target="_2iVPQO8BEfGcj-Tv3p7dxg" source="_PEqIQOmhEfGt1NYIdxW-jA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_OXU5AO8DEfGcj-Tv3p7dxg" name="[Yes]" inPartition="_8J6ncOmeEfGt1NYIdxW-jA" target="_EFV9wO8BEfGcj-Tv3p7dxg" source="_2iVPQO8BEfGcj-Tv3p7dxg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_YOKbQO8DEfGcj-Tv3p7dxg" name="[No]" target="_SkCxEO8DEfGcj-Tv3p7dxg" source="_2iVPQO8BEfGcj-Tv3p7dxg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_cVQMcO8DEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA" target="_F4AOMO8BEfGcj-Tv3p7dxg" source="_EFV9wO8BEfGcj-Tv3p7dxg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_pMXBwO8DEfGcj-Tv3p7dxg" inPartition="_PZrA4OmfEfGt1NYIdxW-jA" target="_PaxswOmiEfGt1NYIdxW-jA" source="_aiD_sOmhEfGt1NYIdxW-jA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_qRzm4O8DEfGcj-Tv3p7dxg" inPartition="_PZrA4OmfEfGt1NYIdxW-jA" target="_VR01IOmhEfGt1NYIdxW-jA" source="_PaxswOmiEfGt1NYIdxW-jA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_s-jhAO8DEfGcj-Tv3p7dxg" inPartition="_PZrA4OmfEfGt1NYIdxW-jA" target="_KqU4QO8CEfGcj-Tv3p7dxg" source="_VR01IOmhEfGt1NYIdxW-jA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_y_K_oO8DEfGcj-Tv3p7dxg" name="[Approved]" target="_RH3WIOmhEfGt1NYIdxW-jA" source="_KqU4QO8CEfGcj-Tv3p7dxg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_31kG0O8DEfGcj-Tv3p7dxg" name="[Rejected]" target="_RH3WIOmhEfGt1NYIdxW-jA" source="_KqU4QO8CEfGcj-Tv3p7dxg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_91x80O8DEfGcj-Tv3p7dxg" name="[Waitlisted]" target="_RH3WIOmhEfGt1NYIdxW-jA" source="_KqU4QO8CEfGcj-Tv3p7dxg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_GPL3wO8EEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA" target="_Lk3DUO8BEfGcj-Tv3p7dxg" source="_RH3WIOmhEfGt1NYIdxW-jA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_HvjeUO8EEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA" target="_SzhmsOmhEfGt1NYIdxW-jA" source="_Lk3DUO8BEfGcj-Tv3p7dxg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Z8pg4O8EEfGcj-Tv3p7dxg" target="_SkCxEO8DEfGcj-Tv3p7dxg" source="_SzhmsOmhEfGt1NYIdxW-jA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_jRty0O8EEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA" target="_HqEowO8BEfGcj-Tv3p7dxg" source="_F4AOMO8BEfGcj-Tv3p7dxg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_51Dc4O8EEfGcj-Tv3p7dxg" target="_aiD_sOmhEfGt1NYIdxW-jA" source="_HqEowO8BEfGcj-Tv3p7dxg"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_cbiKIOmeEfGt1NYIdxW-jA" name="Student" node="_5Y8pwOmgEfGt1NYIdxW-jA _A8G5MOmhEfGt1NYIdxW-jA _sPKdsO7-EfGcj-Tv3p7dxg _dG1hwO8AEfGcj-Tv3p7dxg" edge="_i1n-oO8CEfGcj-Tv3p7dxg _kacnYO8CEfGcj-Tv3p7dxg _p2ag0O8CEfGcj-Tv3p7dxg"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_8J6ncOmeEfGt1NYIdxW-jA" name="Accom Office System" node="_FmVzsOmhEfGt1NYIdxW-jA _Mau4oOmhEfGt1NYIdxW-jA _PEqIQOmhEfGt1NYIdxW-jA _RH3WIOmhEfGt1NYIdxW-jA _SzhmsOmhEfGt1NYIdxW-jA _92RMYO8AEfGcj-Tv3p7dxg _EFV9wO8BEfGcj-Tv3p7dxg _F4AOMO8BEfGcj-Tv3p7dxg _HqEowO8BEfGcj-Tv3p7dxg _Lk3DUO8BEfGcj-Tv3p7dxg _xYvfQO8BEfGcj-Tv3p7dxg _2iVPQO8BEfGcj-Tv3p7dxg" edge="_uFV_YO8CEfGcj-Tv3p7dxg _yrviwO8CEfGcj-Tv3p7dxg _Itgw0O8DEfGcj-Tv3p7dxg _J-AIUO8DEfGcj-Tv3p7dxg _OXU5AO8DEfGcj-Tv3p7dxg _cVQMcO8DEfGcj-Tv3p7dxg _GPL3wO8EEfGcj-Tv3p7dxg _HvjeUO8EEfGcj-Tv3p7dxg _jRty0O8EEfGcj-Tv3p7dxg"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_PZrA4OmfEfGt1NYIdxW-jA" name="Accom Office Staff" node="_aiD_sOmhEfGt1NYIdxW-jA _PaxswOmiEfGt1NYIdxW-jA _VR01IOmhEfGt1NYIdxW-jA _KqU4QO8CEfGcj-Tv3p7dxg _SkCxEO8DEfGcj-Tv3p7dxg" edge="_pMXBwO8DEfGcj-Tv3p7dxg _qRzm4O8DEfGcj-Tv3p7dxg _s-jhAO8DEfGcj-Tv3p7dxg"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_5Y8pwOmgEfGt1NYIdxW-jA" name="Submit Accomadation Application" incoming="_kacnYO8CEfGcj-Tv3p7dxg" outgoing="_p2ag0O8CEfGcj-Tv3p7dxg" inPartition="_cbiKIOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_A8G5MOmhEfGt1NYIdxW-jA" name="&#x9;Receive Application Decision" incoming="_p2ag0O8CEfGcj-Tv3p7dxg" outgoing="_slNpYO8CEfGcj-Tv3p7dxg" inPartition="_cbiKIOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_FmVzsOmhEfGt1NYIdxW-jA" name="Receive Accommodation Application" inPartition="_8J6ncOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Mau4oOmhEfGt1NYIdxW-jA" name="Request Enrolment Verification from University SIS" incoming="_yrviwO8CEfGcj-Tv3p7dxg" outgoing="_Itgw0O8DEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_PEqIQOmhEfGt1NYIdxW-jA" name="Receive Enrolment Verification" incoming="_Itgw0O8DEfGcj-Tv3p7dxg" outgoing="_J-AIUO8DEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_RH3WIOmhEfGt1NYIdxW-jA" name="Record Admissions Decision" incoming="_y_K_oO8DEfGcj-Tv3p7dxg _31kG0O8DEfGcj-Tv3p7dxg _91x80O8DEfGcj-Tv3p7dxg" outgoing="_GPL3wO8EEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_SzhmsOmhEfGt1NYIdxW-jA" name="Notify Student of Decision" incoming="_HvjeUO8EEfGcj-Tv3p7dxg" outgoing="_Z8pg4O8EEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_VR01IOmhEfGt1NYIdxW-jA" name="Make Admissions Decision" incoming="_qRzm4O8DEfGcj-Tv3p7dxg" outgoing="_s-jhAO8DEfGcj-Tv3p7dxg" inPartition="_PZrA4OmfEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_aiD_sOmhEfGt1NYIdxW-jA" name="Review Application Against Allocation Rules and Quotas" incoming="_51Dc4O8EEfGcj-Tv3p7dxg" outgoing="_pMXBwO8DEfGcj-Tv3p7dxg" inPartition="_PZrA4OmfEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_PaxswOmiEfGt1NYIdxW-jA" name="Assess Application" incoming="_pMXBwO8DEfGcj-Tv3p7dxg" outgoing="_qRzm4O8DEfGcj-Tv3p7dxg" inPartition="_PZrA4OmfEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_sPKdsO7-EfGcj-Tv3p7dxg" name="InitialNode16" outgoing="_i1n-oO8CEfGcj-Tv3p7dxg" inPartition="_cbiKIOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_dG1hwO8AEfGcj-Tv3p7dxg" name="Enter Personal and Accommodation Preferences" incoming="_i1n-oO8CEfGcj-Tv3p7dxg _3AZ14O8CEfGcj-Tv3p7dxg" outgoing="_kacnYO8CEfGcj-Tv3p7dxg" inPartition="_cbiKIOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_92RMYO8AEfGcj-Tv3p7dxg" name="Validate Application Details" incoming="_slNpYO8CEfGcj-Tv3p7dxg" outgoing="_uFV_YO8CEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_EFV9wO8BEfGcj-Tv3p7dxg" name="Check Application Rules and Quotas" incoming="_OXU5AO8DEfGcj-Tv3p7dxg" outgoing="_cVQMcO8DEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_F4AOMO8BEfGcj-Tv3p7dxg" name="Determine Application Priority" incoming="_cVQMcO8DEfGcj-Tv3p7dxg" outgoing="_jRty0O8EEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_HqEowO8BEfGcj-Tv3p7dxg" name="Send Application for Staff Decision" incoming="_jRty0O8EEfGcj-Tv3p7dxg" outgoing="_51Dc4O8EEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Lk3DUO8BEfGcj-Tv3p7dxg" name="Update Application Status" incoming="_GPL3wO8EEfGcj-Tv3p7dxg" outgoing="_HvjeUO8EEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_xYvfQO8BEfGcj-Tv3p7dxg" name="Application valid?" incoming="_uFV_YO8CEfGcj-Tv3p7dxg" outgoing="_yrviwO8CEfGcj-Tv3p7dxg _3AZ14O8CEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_2iVPQO8BEfGcj-Tv3p7dxg" name="Student enrolled?" incoming="_J-AIUO8DEfGcj-Tv3p7dxg" outgoing="_OXU5AO8DEfGcj-Tv3p7dxg _YOKbQO8DEfGcj-Tv3p7dxg" inPartition="_8J6ncOmeEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_KqU4QO8CEfGcj-Tv3p7dxg" name="Decision outcome?" incoming="_s-jhAO8DEfGcj-Tv3p7dxg" outgoing="_y_K_oO8DEfGcj-Tv3p7dxg _31kG0O8DEfGcj-Tv3p7dxg _91x80O8DEfGcj-Tv3p7dxg" inPartition="_PZrA4OmfEfGt1NYIdxW-jA"/>
+    <node xmi:type="uml:FlowFinalNode" xmi:id="_SkCxEO8DEfGcj-Tv3p7dxg" name="FlowFinalNode34" incoming="_YOKbQO8DEfGcj-Tv3p7dxg _Z8pg4O8EEfGcj-Tv3p7dxg" inPartition="_PZrA4OmfEfGt1NYIdxW-jA"/>
+  </packagedElement>
+</uml:Model>
